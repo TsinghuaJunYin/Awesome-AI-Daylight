@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Physical quantities, study protocols, and comparison units</title><style>body{max-width:1050px;margin:40px auto;padding:0 24px;font:16px/1.8 system-ui,sans-serif;color:#1f2328}a{color:#0969da}h1,h2{border-bottom:1px solid #d0d7de}table{border-collapse:collapse;display:block;overflow:auto}td,th{border:1px solid #d0d7de;padding:8px 12px;text-align:left}nav{margin-bottom:28px}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+</style></head><body><nav><a href="../index.html">Home</a> · <a href="../docs/papers.html">Papers</a> · <a href="../docs/insights.html">Insights</a> · <a href="../docs/benchmarks.html">Data and metrics</a></nav><main><h1 id="physical-quantities-study-protocols-and-comparison-units">Physical quantities, study protocols, and comparison units</h1>
+<p><a href="../data/study-protocols.json">Protocol JSON</a> · <a href="../data/study-protocols.csv">Protocol CSV</a> · <a href="evidence.html">Study comparisons</a></p>
+<h2 id="outputs-and-definitions">Outputs and definitions</h2>
+<table>
+<thead>
+<tr>
+<th>Output</th>
+<th>Source or example</th>
+<th>Protocol fields</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Illuminance and luminance</td>
+<td><a href="https://doi.org/10.1145/192161.192286">Radiance</a></td>
+<td>Lux or cd/m², geometry, sky, materials, sampling, plane, and direction</td>
+</tr>
+<tr>
+<td>UDI</td>
+<td><a href="https://doi.org/10.1191/1365782805li128oa">Original 2005 paper</a></td>
+<td>100-2000 lux; occupancy and point/area aggregation</td>
+</tr>
+<tr>
+<td>UDI variant</td>
+<td><a href="https://doi.org/10.3390/app16062757">DayANN</a></td>
+<td>300-3000 lux, DF sky, and whole-room versus sensor-point split</td>
+</tr>
+<tr>
+<td>DA field</td>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117541">MHF</a> and <a href="https://doi.org/10.1016/j.enbuild.2026.117687">window combination</a></td>
+<td>Threshold, occupied hours, weather, map scale, and temporal overlap</td>
+</tr>
+<tr>
+<td>sDA and ASE</td>
+<td><a href="https://webstore.ansi.org/preview-pages/IESNA/preview_IES%2BLM-83-12.pdf">LM-83-12</a>, <a href="https://ies.org/products/approved-method-ies-spatial-daylight-autonomy-sda-and-annual-sunlight-exposure-ase/">LM-83-23</a></td>
+<td>Standard edition, shading rules, occupancy, postprocessing, and area weighting</td>
+</tr>
+<tr>
+<td>DGI</td>
+<td><a href="https://doi.org/10.1016/j.buildenv.2024.112163">Sparse ceiling sensing</a></td>
+<td>Eye height/direction, DGI&gt;22, blind event, overall event error and confusion matrix</td>
+</tr>
+<tr>
+<td>DGP</td>
+<td><a href="https://doi.org/10.1016/j.enbuild.2006.03.017">Wienold and Christoffersen</a></td>
+<td>Viewpoint, luminance distribution, probability indicator, and subjective response</td>
+</tr>
+<tr>
+<td>Spectral exposure</td>
+<td><a href="https://doi.org/10.25039/s026.2018">CIE S 026/E:2018</a></td>
+<td>Receptor weighting, photopic illuminance, melanopic EDI, eye plane, and exposure timing</td>
+</tr>
+<tr>
+<td>DF-derived targets</td>
+<td><a href="https://doi.org/10.3390/buildings16102025">MTL-Light</a></td>
+<td>Mean/Min/Max DF and the paper's continuous DFdepth at 3.3% under CIE overcast sky</td>
+</tr>
+</tbody>
+</table>
+<h2 id="observed-sample-units">Observed sample units</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Reported coverage</th>
+<th>Unit or condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.3390/app16062757">DayANN</a></td>
+<td>288 simulated cases</td>
+<td>Room configuration and sensor points</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2025.114141">CUGERLight</a></td>
+<td>1,764 simulated offices</td>
+<td>Whole building and geometry family</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jobe.2025.113496">DPPT</a></td>
+<td>367,254 simulations and 100 training cities</td>
+<td>Case, city, climate, and room family</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jobe.2026.116166">Window-image sensing</a></td>
+<td>17,344 observations across eleven days</td>
+<td>Day and weather event</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117579">Multi-point learning</a></td>
+<td>340,312 observations over three years</td>
+<td>Time sequence, sensor position, and building</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.energy.2026.141903">SolarLab</a></td>
+<td>Eight months, five-minute observations, seven models, two sensor positions</td>
+<td>Sensor and dimming threshold</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114971">Urban prototype mapping</a></td>
+<td>100 prototypes and about 29,000 mapped facade planes</td>
+<td>Prototype and mapped facade</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jobe.2026.116224">Entryway HDR</a></td>
+<td>Eight designs and 288 simulated HDR images</td>
+<td>Original image and interpolated derivative</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2025.116801">Personal shading</a></td>
+<td>4,860 simulated personas and one field occupant</td>
+<td>Persona, participant, and action</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2025.113761">HDR preference</a></td>
+<td>Four occupants and ten HDR cameras</td>
+<td>Person, day, workstation, and image pair</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jobe.2026.116225">Office perception</a></td>
+<td>Eighteen participants and two task types</td>
+<td>Person, task, and horizontal/vertical plane</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117470">Inter-laboratory glare</a></td>
+<td>Three countries and 2,000 resampled datasets per site</td>
+<td>Participant, session, location, and resample</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114239">Glazing profiles</a></td>
+<td>6,269 spectra, 25 prototypes, 70.1% average coverage</td>
+<td>Original spectrum and representative cluster</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114276">Nocturnal EDI</a></td>
+<td>Fourteen sites and 652 spectral points</td>
+<td>Site, spectrum, and night condition</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.3390/buildings16102025">MTL-Light</a></td>
+<td>384 full-factorial room cases; 80/20 train-test and training-only five-fold selection</td>
+<td>Whole case and out-of-fold intermediate features</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2610.33737">SegFormer DF</a></td>
+<td>20,687 generated rooms; 500 reserved synthetic / 499 scored; 102 project-model rooms in eighteen buildings</td>
+<td>Synthetic split, source building, and ninety-room low-DF subset</td>
+</tr>
+</tbody>
+</table>
+<h2 id="spatial-temporal-and-information-holdouts">Spatial, temporal, and information holdouts</h2>
+<p>For spatial prediction, keep each complete room or geometry in one partition before expanding grid points. For images, pair source views and their transforms within the same group. For time series, use complete days or weather events and fit preprocessing inside training. Climate, external obstruction, materials, and geometry can be held out separately before testing their joint change.</p>
+<p>Sensor experiments retain the available points, histories, horizons, and update frequency. Distinguish current spatial completion from future-time forecasting. User experiments retain participant and full-session identities alongside task, plane, view direction, and control authority. Each proposed holdout answers a different transfer question.</p>
+<h2 id="reference-simulation-and-measurement">Reference simulation and measurement</h2>
+<p>The <a href="https://www.radiance-online.org/download-install/radiance-source-code">Radiance source page</a>, <a href="https://github.com/LBNL-ETA/Radiance/tree/master">LBNL implementation</a>, and <a href="https://github.com/LBNL-ETA/Radiance/blob/master/License.txt">Radiance Software License 2.0</a> provide the software reference. Record the actual version, sky model, geometry, optics, sensor grid, and convergence settings alongside training labels. The <a href="https://doi.org/10.1016/0038-092x(93)90017-i">Perez model</a> and its <a href="https://doi.org/10.1016/0038-092X(93)90157-J">corrigendum</a> define a separate weather-to-sky component.</p>
+<p>Simulation convergence, simulation-to-measurement error, and surrogate-to-reference error provide three identifiable stages. <a href="https://github.com/NMBU-BuildingPhysics/SpatialSpectralMonitoring">Spatial-spectral monitoring</a> offers instrumentation for a fixed-unit field reference. The protocol registry keeps reported study settings separate from the proposed holdouts and ablations in <a href="evidence.html">study comparisons</a>.</p>
+<h2 id="connecting-prediction-to-an-action">Connecting prediction to an action</h2>
+<p>Annual design tests can report indicator error, threshold flips, local dark/bright regions, and candidate ranking. Glare tests add tail cases and view direction. Control tests fix the predictor while changing the controller, then fix the controller while changing the predictor, with a common information and total-latency budget. Pareto-selected and inverse-generated candidates can be independently re-simulated to evaluate feasibility and final target achievement.</p>
+<p>Outdoor shadow masks, irradiance forecasts, inverse-rendered attributes, and HDR lighting priors provide useful interfaces. Their building use adds calibrated photometric units, facade incidence, optical transmission, and propagation to the actual receiving plane.</p>
+<h2 id="study-protocolsindependenceunits-and-decisions">Study protocols:independence,units and decisions</h2>
+<p>Protocol counts refer to study groups.Images,paired positions,time steps,people and climates are distinct units.Outdoor diffuse illumination uses a photometric transport interface before workplane decisions;interval semi-width is retained explicitly.</p>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Scale</th>
+<th>Metrics</th>
+<th>Split / transfer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1016/j.solener.2026.115035">Non-intrusive prediction of daylight glare probability using CNN-based algorithm for indoor daylighting and solar control</a></td>
+<td>1000 HDR_images; 12 predefined_locations; 4 locations_per_image; 4000 image_coordinate_samples</td>
+<td>DGP R²; MSE; location error; end-to-end latency</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1145/3798095">Enhancing Building Energy Efficiency with a Modular AI-based Smart Lighting System</a></td>
+<td>230 collection_days; 2 workplane_positions; 6 luminaires; 42 office_area_m2</td>
+<td>illuminance prediction; artificial-lighting demand; installation/cost scenarios</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114603">Multi-indicator performance prediction in residential buildings: A multimodal fusion method based on cross-attention</a></td>
+<td>14 climate_cities; 5 climate_zones</td>
+<td>MAE; RMSE; R²; MAPE; CV-RMSE by target</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1061/JAEIED.AEENG-2272">Overcoming Computational Limits in Classroom Lighting Design through Machine Learning–Based Prediction</a></td>
+<td>4 climate_zones</td>
+<td>target-wise prediction; leave-one-climate-out transfer</td>
+<td>Leave one climate out; four climates</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114378">A spatiotemporal indoor thermal and visual quality prediction framework based on a structured multi-branch CNN–LSTM network</a></td>
+<td>Case protocol</td>
+<td>temperature RMSE°C; humidity RMSE%RH; illuminance RMSE lx</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00016">Diffuse Horizontal Illuminance Estimation and Predictive Uncertainty Quantification for Daylighting Applications</a></td>
+<td>1 measurement_stations; 1 sampling_interval_minutes; 1 training_years; 5 external_test_years; 95438 training_records</td>
+<td>nRMSE; nMBE; nMAE; R²; coverage; interval semi-width klux</td>
+<td>Train 2024; external tests 2019–2023</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1177/1420326X261490703">Explainable artificial intelligence for multimodal visual comfort prediction: Integrating environmental, physiological, and perceptual data</a></td>
+<td>6 ensemble_classifiers; 3 comfort_classes</td>
+<td>classification accuracy; SHAP feature contributions</td>
+<td>Leave one subject out</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1051/e3sconf/202675704003">Using computer-vision AI for occupant-centric control of solar shading</a></td>
+<td>3 people; 2 light_source_directions; 2 light_change_states; 3 repeats_per_case; 36 control_trials; 18 glare_removal_trials; 18 reopening_trials</td>
+<td>glare removal success; reopening success; reaction time; subject judgment</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1991078/full">AI-based DSS framework for multi-objective daylighting optimization of a high-performance office in Nizwa, Oman</a></td>
+<td>12 design_variables; 30 preliminary_cases; 450 search_individuals; 89 Pareto_solutions</td>
+<td>UDI; cDA; DGP; GA; Composite Performance Score</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0358774">Graph attention spatio-temporal graph neural network based human–light interaction modeling for indoor lighting environments</a></td>
+<td>7 collection_days; 1 sampling_interval_seconds; 302400 time_steps; 6 human_nodes; 8 luminaire_nodes</td>
+<td>MAE;MSE;RMSE;R²;target sensor illuminance</td>
+<td>Chronological contiguous70/15/15</td>
+</tr>
+</tbody>
+</table>
+<h2 id="protocols-from-design-pools-to-field-lighting">Protocols from design pools to field lighting</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Samples and units</th>
+<th>Outputs</th>
+<th>Evaluation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1177/17442591261483172">Machine-learning-based surrogate models for daylight–glare optimisation in adaptive-reuse heritage buildings</a></td>
+<td>15625 shape_candidates; 7500 annual_simulations; 119 position_screen_candidates</td>
+<td>sDA, mean illuminance and sDG</td>
+<td>RMSE;MAE;R²;Spearman;Recall@TopK;sDA;sDG</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.115340">Multi-objective optimisation of building envelopes: A surrogate-assisted three-tier verification framework</a></td>
+<td>3 climate_cases; 5 random_seeds; 5 CV_folds; 789 verified_Pareto_designs; 200 initial_LHS_points</td>
+<td>Thermal, structural, daylight and cost objectives with verified fronts</td>
+<td>R²;Spearman;hypervolume;sDA;ASE1000,250;annual EUI;cost</td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00119">Intelligent Control Strategies for Kinetic Façades Using Artificial Neural Networks and Multi-Criteria Decision-Making: Achieving Energy Efficiency and Visual Comfort</a></td>
+<td>3200 daylight_samples; 25740 hourly_energy_simulations; 4 decision_strategies</td>
+<td>rUDI, Ev, hourly energy and control angle</td>
+<td>R²;MAE;rUDI;Ev;sDA;glare control;annual total energy</td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00193">Optimizing the Tree Allocation Problem for Sustainable Neighborhoods Using Surrogate Models for Daylight, Solar Radiation, Outdoor Comfort, and View Assessment</a></td>
+<td>1000 samples_per_allocation; 2 allocation_types; 20 design_parameters; 100 generations; 50 population; 5 clusters</td>
+<td>UTCI/radiation surrogates and UDI/green-view constraints</td>
+<td>R²;MAE;UTCI;incident radiation;UDI;green view</td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s41598-026-58858-4">Adaptive lighting control in intelligent buildings using artificial neural networks: design, implementation, and experimental validation</a></td>
+<td>4 field_months; 60 feedback_interval_seconds; 50 training_repeats; 1 control_zones; 500 minimum_illuminance_lux</td>
+<td>Dimming fraction with measured illuminance and energy</td>
+<td>R²;lighting electrical energy;minimum-illuminance compliance</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114614">Optimization -informed design of office buildings in Egypt’s new capital using supervised machine learning regression and genetic algorithms</a></td>
+<td>50 thermal_zones</td>
+<td>Energy and environmental performance objectives</td>
+<td>Target-specific regression error;EUI;environmental objectives</td>
+</tr>
+<tr>
+<td><a href="https://www.mdpi.com/2075-5309/16/8/1566">Rapid Evaluation of University Classrooms Using an MLP Classification Model Based on Daylight–Thermal Performance</a></td>
+<td>50 survey_classrooms; 10 survey_campuses; 2500 simulated_designs; 312 positive_designs; 2188 other_designs; 2000 training_designs; 500 test_designs; 11 design_parameters</td>
+<td>Pareto-class labels</td>
+<td>Accuracy;recall;F1;sDA;UDI;DGP;heating energy</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.energy.2026.141159">Transfer learning-based multi-physics surrogate modeling and low-carbon optimization for complex public buildings</a></td>
+<td></td>
+<td>Multi-task performance predictions and optimization candidates</td>
+<td>Prediction error;target sample budget;multi-objective performance</td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s41598-026-67633-4">An intelligent model for managing visual comfort and building energy consumption through facade control using reinforcement learning</a></td>
+<td>3 weather_cities; 3 facade_states</td>
+<td>Discrete actions and simulated energy/DGP</td>
+<td>DGP;reported hourly W/m²;action accuracy</td>
+</tr>
+<tr>
+<td><a href="https://link.springer.com/article/10.1007/s44163-026-02299-5">Multi-objective intelligent optimization and control of indoor thermal and light environment based on NNMPC</a></td>
+<td>5 building_storeys; 8 envelope_variables; 100 optimization_population; 200 optimization_iterations</td>
+<td>Environmental predictions and HVAC/lighting controls</td>
+<td>Target-specific prediction error;illuminance compliance;PPD;IGD;HV;energy</td>
+</tr>
+</tbody>
+</table>
+<h2 id="building-geometry-and-engineering-protocols">Building geometry and engineering protocols</h2>
+<p>Scene, building, component, run and candidate counts represent distinct units. Mixed-domain benchmarks retain building subsets; paper, dataset and software permissions are recorded separately.</p>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Task and reference</th>
+<th>Scale</th>
+<th>Metrics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117501">An integrated framework for optimizing daylighting and thermal performance of subtropical secondary school buildings via measurement, simulation and machine learning</a></td>
+<td>Field-calibrated school form and daylight multi-objective design; School field calibration and parametric simulation</td>
+<td></td>
+<td>Daylight objectives;thermal comfort;energy;GBR error;SHAP;verified Pareto quality</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117928">Multi-objective optimization of daylighting performance and thermal comfort in elevated subway stations: Integrating field calibration and data-driven analysis</a></td>
+<td>Coupled glazing ratio/transmittance design for elevated stations; Typology survey, five Wuhan stations and simulation</td>
+<td>551 typology_survey_buildings; 5 field_calibration_stations; 10 architectural_parameters</td>
+<td>UDI100–2000;SET* comfort;surrogate error;SHAP;Pareto feasibility</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.115010">How do urban morphology and façade design parameters synergistically affect building energy use, daylight, and outdoor thermal comfort? Explainable machine learning-based approach</a></td>
+<td>Joint urban-form and facade effects on daylight factor; LHS physical-performance simulations</td>
+<td>16 retained_variables; 11 urban_form_variables; 5 facade_variables</td>
+<td>DF prediction error;EUI;UTCI;SHAP;parameter interactions</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114663">A machine learning approach for predicting thermal and visual comfort in naturally ventilated hospital buildings in rural regions</a></td>
+<td>Visual-comfort classification in naturally ventilated hospitals; Naturally ventilated rural-hospital field survey</td>
+<td>529 field_feedback_records; 31 reported_variables; 6 model_families</td>
+<td>Accuracy;F1;confusion matrix;MSE;RMSE;SHAP</td>
+</tr>
+<tr>
+<td><a href="https://research.tudelft.nl/en/publications/graph-representation-and-operator-sensitivity-in-gnn-based-daylig/">Graph Representation and Operator Sensitivity in GNN-based Daylight Prediction</a></td>
+<td>Controlled comparison of daylight graph representations and operators; Single-window-room daylight surrogate</td>
+<td>2 graph_formulations; 5 message_passing_operators</td>
+<td>DF error;operator variance;feature ablation;rotation/scale response</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.118222">EEG-based investigation of indoor occupant tolerance under “three elements of stimuli”: Taking glare perception as an example</a></td>
+<td>EEG discomfort windows and shading behavior under dynamic glare; Simulation-derived stimulus clustering and cabin replay</td>
+<td>10 participants; 14 stimulus_profiles; 1896 recorded_minutes; 2 collection_batches</td>
+<td>AUC;accuracy;EEG features;stimulus intensity/duration/rate;lead time;false alarms</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117249">A virtual reality investigation of dual-aspect classroom daylighting: balancing adolescent satisfaction and daylight provision</a></td>
+<td>VR perception and annual daylight for dual-aspect fenestration; Field classroom, VR and climate-based daylight simulation</td>
+<td>40 presence_questionnaire_participants</td>
+<td>IPQ;subjective satisfaction;cognitive tasks;gaze;DA;UDI</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.118099">When the sun is in occupants' field of view: assessing discomfort glare, thermal comfort, and overall comfort</a></td>
+<td>Cross-domain evaluation with the real sun in view; LOBSTER participant experiments under real sunlight</td>
+<td>2 glare_levels; 2 thermal_levels; 4 factorial_conditions</td>
+<td>DGP;visual ratings;thermal ratings;overall comfort;physiology;mixed effects</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.115046">Spatiotemporal and occupant-centered assessment of circadian-effective daylight exposure in a single-sided window room in Sapporo</a></td>
+<td>Eye-level m-EDI exposure by time, space and view direction; ALFA simulation of one Sapporo room</td>
+<td>1 modeled_room_typologies</td>
+<td>m-EDI;area≥250lx;exposure probability;time/season/weather interactions</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114708">Advancing spectrally selective window design: From energy–centric to energy–daylight–color coupling</a></td>
+<td>Spectral-shape comparison at fixed average transmittance; Year-long measured Beijing daylight spectra</td>
+<td>8 representative_glazing_spectra; 360 spectral_wavelength_min_nm; 830 spectral_wavelength_max_nm</td>
+<td>M/P;CCT;color rendering;window-induced color difference;spectral-average transmittance</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114469">Spectral power distributions regulate pupillary adaptive adjustment via Melanopic equivalent daylight illuminance: A basis for optimizing healthy luminous environments</a></td>
+<td>Calibration of spectra, mel-EDI and pupil response; Controlled optical-laboratory source</td>
+<td>20 participants; 11 LED_channels</td>
+<td>mel-EDI;relative pupil diameter;brightness ratings;EEG arousal</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.115154">Task-dependent effects of dynamic daylight on alertness and cognitive control in a university multimedia classroom</a></td>
+<td>Multimodal evaluation of dynamic daylight, task and time; Repeated measurements in a real university classroom</td>
+<td>44 participants; 3 aperture_conditions; 3 times_of_day; 2 cognitive_tasks</td>
+<td>SART;Stroop;illuminance CV;screen/background ratio;ECG;fNIRS;mixed effects</td>
+</tr>
+</tbody>
+</table>
+<h2 id="daylight-design-and-calibration-protocols">Daylight design and calibration protocols</h2>
+<p>Designs, field points, courts, days and paired conditions retain distinct units. Occupancy schedules, weather and metric conventions accompany each comparison.</p>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Scale</th>
+<th>Metrics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00212">A Multilevel Penalty Function-Based NSGA-II Framework for Vertical Shading Devices: Optimizing Daylight Performance</a></td>
+<td>5 profile_control_points; 30 population; 60 generations</td>
+<td>UDI100–3000;sDA;ASE;feasible fraction;simulator calls</td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00213">Deterministic Daylight Optimization of Rectangular Window Geometry: Extended Sky Factor Screening and Honeybee–Radiance Evaluation</a></td>
+<td>48905 viable_window_configurations; 295 Radiance_shortlist_states; 3 field_reference_points</td>
+<td>Sky Factor;TAD;DF;contrast ratio;field MAPE;shortlist recall</td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00191">Optimizing Daylighting and Energy Performance through Lightwell Placement with Façade Modifications in a Tropical Public Library</a></td>
+<td>1 case_buildings</td>
+<td>sDA300/50%;ASE1000,250h;glare;EUI;spatial coverage</td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00117">Optimizing Horizontal Shading Devices for Daylight Performance and Energy Efficiency in Kathmandu's Office Buildings: A Multi-Objective Study Under Current and Future Climate Scenarios</a></td>
+<td>210 simulated_designs; 33 nondominated_designs; 16 daylight_feasible_designs; 3 feasible_ASE_zero_designs</td>
+<td>sDA;ASE;EUI;Pareto membership;feasibility;climate regret</td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00187">Multi-Criteria Evaluation of South Classroom Windows Forms in BWh Climate: Daylight Performance, View Quality and Energy Efficiency</a></td>
+<td>10 window_configurations</td>
+<td>sDA;ASE;UDI;lighting energy;quality of view;TOPSIS sensitivity</td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00188">Integrated Multi-Metric Evaluation of Fixed External Shading Strategies and Window-To-Wall Ratio in a Hot–Dry, Clear-Sky Climate</a></td>
+<td>3 WWR_scenarios; 6 fixed_shading_families</td>
+<td>sDA;UDI;ASE;EUI;thermal comfort hours;feasibility</td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00058">Daylight and Thermal Trade-offs of Glazing–Overhang Retrofits in a Hot-Coastal Educational Drawing Hall</a></td>
+<td>3 glazing_families; 3 overhang_depths; 9 facade_cases; 6 independent_monitoring_days; 42 temperature_pairs; 45 weight_combinations</td>
+<td>sDA;ASE exposed area;UDI;cooling load;PMV;MAE;RMSE;rank stability</td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00061">Performance Assessment of a Bio-inspired Adaptive Shading System for Improved Daylighting and Glare Control: An Office Building Case Study</a></td>
+<td>3 view_scenarios; 2 solstice_dates; 3 times_per_date; 18 paired_conditions; 17 conditions_with_DGP_decrease; 7 shaded_disturbing_or_intolerable_conditions</td>
+<td>DGP;vertical eye illuminance;glare class;paired change;action count</td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00192">Parametric Optimization of Shading Devices to Improve Classroom Daylighting Performance</a></td>
+<td>4 shading_families; 1 case_classrooms</td>
+<td>Study-schedule sDA;ASE;UDI;UGR;lighting energy;view-specific DGP in proposed comparisons</td>
+</tr>
+<tr>
+<td><a href="https://solarlits.com/article/jd-2026-00181">Assessing the Accuracy of Multispectral Simulation Tools for Predicting Non-Visual Lighting Metrics in Sports Hall Building</a></td>
+<td>5 badminton_courts</td>
+<td>Vertical illuminance error;spectral irradiance error;CS;melanopic EDI</td>
+</tr>
+</tbody>
+</table>
+<h2 id="illuminationglare-and-forecast-protocols">Illumination,glare and forecast protocols</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Scale and units</th>
+<th>Outputs</th>
+<th>Metrics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arxiv.org/abs/2607.04796">Glare Mitigation using a Differentiable Unified Glare Rating</a></td>
+<td>3 radiometric_domains; 64 spatial_map_width; 4096 spatial_map_parameters</td>
+<td>Optimized materials/emitters and continuous UGR objective</td>
+<td>Soft/hard UGR;luminance;task illuminance;color shift;convergence time</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2607.21562">Scene Parameter Saliency via Differentiable Light Transport</a></td>
+<td>6 max_path_bounces; 1024 samples_per_pixel</td>
+<td>Signed parameter derivatives and material saliency</td>
+<td>Derivative magnitude/sign;rank agreement;realized metric change;render budget</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2603.05758">Full Dynamic Range Sky-Modelling For Image Based Lighting</a></td>
+<td>256 comparison_resolution_low; 512 comparison_resolution_high; 0.5 solar_disk_degrees</td>
+<td>FDR sky maps and downstream illumination</td>
+<td>EV;integrated illumination;solid-angle peak quantity;FID;HDR-VDP3;room illuminance</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2610.21795">Single-stage joint diffusion of sky images and clear-sky index for ultra-short-term irradiance forecasting: what the frame-to-irradiance stage discards</a></td>
+<td>2 cadence_minutes; 8 history_frames; 8 future_frames; 16 forecast_horizon_minutes; 1998 matched_test_windows</td>
+<td>Eight future frames and clear-sky-index/irradiance distributions</td>
+<td>GHI RMSE W/m²;CRPS;CRPSS;interval coverage;ramp-event scores</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.08726">AIR: Agentic Inverse Rendering of Indoor Lighting and Materials</a></td>
+<td>4 synthetic_rooms; 132 training_images_per_room; 18 heldout_views_per_room; 3 new_lighting_setups</td>
+<td>Lights,per-surface materials and relightable Blender scenes</td>
+<td>PSNR dB;relative brightness;parameter uncertainty;fact consistency;agent cost</td>
+</tr>
+</tbody>
+</table>
+<h2 id="spatial-radiometric-and-weather-event-protocols">Spatial, radiometric and weather-event protocols</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Scale and units</th>
+<th>Outputs</th>
+<th>Metrics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arxiv.org/abs/2609.28300">RoomLight: A 2.5D Illumination Prior for Indoor Environments</a></td>
+<td>2233 training_panoramas; 25 external_prior_evaluation_panoramas</td>
+<td>Depth-aligned radiance and optimizable area emitters</td>
+<td>LDR PSNR/SSIM/LPIPS;linear-HDR PSNR;depth AbsRel;render error</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2606.28635">AEGIR: Modeling Area Emitters for Indoor Inverse Rendering using Gaussian Splatting</a></td>
+<td>20000 deferred_optimization_steps; 40 reported_single_GPU_minutes_approx</td>
+<td>Decomposed area emitters, materials and illumination</td>
+<td>PSNR;SSIM;LPIPS;local/environment light reconstruction;render cost</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.14445">Artisan3D: Reconstructing 3D Indoor Scenes with Agents that Disambiguate Geometry, Materials, and Lighting</a></td>
+<td>5 synthetic_scenes; 5 real_phone_scenes; 5 stage_agent_types; 4 ambiguity_groups</td>
+<td>Editable geometry, materials and lights</td>
+<td>Perceptual reconstruction;ambiguity diagnosis;edit correctness;time/tokens</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2608.11254">FarSky: Task-Aware Latent-Space Coupling for Generative Intra-Hour Solar Forecasting</a></td>
+<td>30 image_interval_seconds; 128 input_image_side_pixels; 60 PVOT_test_days; 12 PVOT_validation_days; 28 METAS_test_days</td>
+<td>Future irradiance distributions and sky samples</td>
+<td>RMSE;forecast skill;CRPS;prediction intervals;ramp F1</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2609.11135">Bidirectional Multimodal Fusion of Sky Images and Time-Series for Solar Forecasting with Large Language Models</a></td>
+<td>2 SIRTA_step_minutes; 1 SKIPPD_step_minutes; [16, 32, 64] forecast_steps; 20 SKIPPD_test_days; 100 SKIPPD_validation_days</td>
+<td>Dataset-specific multi-step GHI or PV</td>
+<td>Normalized MSE/MAE;clear/cloudy stratification;few-shot error;inference cost</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.02776">HoliLight: Holistic Lighting Understanding, Estimation, and Editing</a></td>
+<td>5938 real_HDR_panoramas; 9 azimuth_crops_per_panorama; 7 max_OLAT_renders_per_view; 9 diffuse_spheres_in_render_loss</td>
+<td>Semantic sources, HDR maps and edited outputs</td>
+<td>Recall@30;direction error;log-intensity error;color angle;shape IoU;render RMSE</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.40149">UniHDR: Universal HDR Reconstruction from a Single Image</a></td>
+<td>86580 training_LDR_HDR_pairs; 4170 source_panoramas; 181 SI_HDR_test_scenes; 150 Laval_test_panoramas; 117 outdoor_test_panoramas; 12 transformer_evaluations_per_image</td>
+<td>Linear HDR and inverse camera response</td>
+<td>PU21-PSNR/SSIM;highlight energy/quantile/spatial error;render RMSE;sun direction</td>
+</tr>
+</tbody>
+</table>
+<h2 id="measurements-weather-and-control-decisions">Measurements, weather and control decisions</h2>
+<p>The comparisons distinguish simulated scenarios, HDR images, repeated measurements, participants and control events. Illuminance, luminance, annual daylight metrics and preference receive task-specific evaluation. The comparison column describes study extensions.</p>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Inputs → outputs</th>
+<th>Scale and units</th>
+<th>Metrics</th>
+<th>Comparison design</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.115291">Integrating obstruction effect into daylighting design for home-offices through an interpretable decision-tree model</a></td>
+<td>Home-office design and obstruction → Visual-performance classes</td>
+<td>11040 parametric scenarios</td>
+<td>Daylight/glare outcomes; obstruction groups; rule stability</td>
+<td>The 11,040 parametric scenarios define the rule-learning domain. Fixed cities, materials and solvers support obstruction-grouped comparisons of low-obstruction glare, high-obstruction daylight shortage and rule stability in new parameter domains.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117830">Prediction and multi-objective optimization of daylighting and energy performance in the university library atrium using explainable ensemble model and NSGA-II</a></td>
+<td>Atrium, skylight, adjacent-space parameters and climate → Daylight/cooling predictions and multi-objective designs</td>
+<td></td>
+<td>Daylighting; cooling; surrogate error; Pareto/ranking; re-simulation</td>
+<td>Skylight, atrium and adjacent-space parameters jointly define design comparisons. Fixed climate and simulation budgets separate surrogate fitting, NSGA-II search, multi-criteria ranking and final re-simulation, with sensitivity reported by latitude and spatial depth.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.115047">A human–shading interaction approach for deriving personal vertical illuminance setpoints for shading control in shared offices</a></td>
+<td>Shading events, workstation views and HDR vertical illuminance → Personal behavioral setpoints and action delays</td>
+<td></td>
+<td>Vertical-illuminance setpoint; action delay; person/view context; feedback</td>
+<td>The 90th percentile defines a context-specific behavioral threshold, with workstation, view and time defining samples. Comparisons can distinguish operators from affected colleagues and record action delay, vertical illuminance and explicit preference feedback.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.energy.2026.141903">Comparative analysis of machine learning techniques for workplane illuminance estimation and photosensor placement assessment in DLCs</a></td>
+<td>Ceiling sensor observations → Workplane illuminance and dimming decision</td>
+<td>8 observation months; 5 sampling interval minutes; 7 model families; 2 ceiling sensors</td>
+<td>Regression error; control-range error; threshold decisions; sensor location</td>
+<td>Eight months of five-minute SolarLab data compare seven models and two ceiling sensors. Full-range regression, the 300–1000 lux control range and 500 lux threshold decisions receive separate scores, including dimming-error direction and sensor location.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117687">Generalizable annual daylighting performance prediction: Algorithm model for combining DA from individual windows</a></td>
+<td>Single-window and morning/afternoon DA → Combined-window DA</td>
+<td></td>
+<td>Single/multi-window DA; hourly-reference agreement; geometry transfer</td>
+<td>Single-window DA, morning/afternoon components and multi-window combinations define distinct outputs. A common hourly reference supports tests of combination approximations and thresholding, grouped by symmetric/L-shaped rooms, climate and time settings.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114718">Real-time optimization of a dynamic solar PV integrated shading design with data-driven reactive control and spatial daylighting prediction</a></td>
+<td>PV shading geometry and current conditions → Daylight, glare, view, and PV decisions</td>
+<td>255 shading configurations</td>
+<td>Spatial daylight; glare; view; PV generation; net energy; control</td>
+<td>The 255 translation/rotation configurations support spatial daylight/glare prediction. Fixed window geometry, PV accounting and baseline control separate surrogate accuracy, view, generation, lighting and annual net energy, followed by field closed-loop evaluation.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117579">Multi-point indoor illuminance prediction using hybrid LSTM-XGBoost for daylight-responsive lighting control</a></td>
+<td>Multi-point time series → Indoor illuminance</td>
+<td>3 measurement years; 340312 measurement records; 5 models</td>
+<td>Location-specific error; chronological performance; weather/building transfer</td>
+<td>Three years of 340,312 measurements use chronological splits. Five models receive separate window-side and corridor-side evaluations. Fixed horizons and locations support seasonal, weather, sensor-drift and new-building tests with location-specific errors.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117541">Generalizable annual daylighting performance prediction: Unified-field encoding for partitioned interiors</a></td>
+<td>Partition geometry and encoded conditions → Annual DA field</td>
+<td>3 physical-field channels; 3 semantic-mask channels</td>
+<td>DA-field error; partition/obstruction regions; climate transfer</td>
+<td>The current task uses Guangzhou climate and unobstructed exteriors. Three physical-field and three semantic-mask channels provide separate encodings. Fixed layout splits support additional exterior-obstruction, shading and climate tests using DA-field and occluded-region errors.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114621">Interpretable predictive model-based architectural design strategies for mitigating reflected daylight glare in urban residential buildings</a></td>
+<td>Building and solar geometry → Reflected-glare DGP</td>
+<td></td>
+<td>DGP RMSE; attribution; human glare feedback; end-to-end time</td>
+<td>Reported DGP RMSE is 0.0413; SHAP describes attribution to features such as incidence and solid angles. Simulation-label fitting, occupant glare responses and end-to-end computational cost can be reported separately; 0.87 ms concerns model evaluation.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jobe.2026.116224">High dynamic range imaging for visual comfort prediction in building entryways using luminance mapping and deep regression modeling</a></td>
+<td>Entryway geometry, view, and time → Luminance distribution</td>
+<td>8 entryway design types; 288 HDR images</td>
+<td>Luminance RMSE; image/time/design holdout; augmentation sensitivity</td>
+<td>Eight entryway designs produce 288 fisheye HDR images, with radial-basis interpolation for annual augmentation. Original-image, time and design holdouts can be separated. The 21 cd/m² RMSE compares measured HDR with Radiance luminance; learned predictions receive separate metrics.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114475">Surrogate model-based design optimization of modular façades under multifunctional scenarios</a></td>
+<td>Facade-aperture image → DA, glare autonomy, and thermal fields</td>
+<td>12 panel-grid rows; 18 panel-grid columns; 3 spatial layouts</td>
+<td>DA; glare autonomy; thermal comfort; evaluation/end-to-end cost</td>
+<td>A 12×18 panel grid and three spatial layouts define the Singapore teaching-building case. Fixed search and high-fidelity budgets separate per-evaluation runtime, end-to-end time, DA, glare and thermal comfort, including re-simulation of selected designs.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jobe.2026.116166">Daylight-linked lighting control sensing: Real-time prediction of daylight illuminance distribution using non-intrusive image</a></td>
+<td>Window crop, coordinates, and time → Workplane illuminance</td>
+<td>17344 samples; 11 field days</td>
+<td>Daily/weather-group error; R2; threshold/control error</td>
+<td>The 17,344 samples come from 11 field days; day-held-out and independent-new-day tests remain separate. Weather-day and room grouping retain negative R2 under overcast holdout, alongside threshold decisions, image conditions and control error.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114465">A Kriging-Markov hybrid method for real-time spatiotemporal indoor daylight prediction under data-sparse and sensor-limited conditions toward adaptive daylight control applications</a></td>
+<td>Sparse sensors and limited history → Unmeasured-position and future illuminance</td>
+<td></td>
+<td>Spatial/time prediction error; sensor/history budget; fixed-controller outcomes</td>
+<td>Unmeasured spatial locations and near-future times form two prediction targets. Explicit sensor counts/layouts, history and horizons support separate Kriging, Markov and combined-model tests, followed by evaluation with a fixed controller.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jobe.2026.115883">User-centered multi-objective optimization of photovoltaic blinds geometric design integrating daylighting, energy, and visual preference via XGBoost, NSGA-II, discrete choice experiments</a></td>
+<td>Blind geometry, daylight/energy labels and VR choices → Pareto designs, visual preferences and design rankings</td>
+<td></td>
+<td>Daylight/energy; Pareto feasibility; choice probabilities; use feedback</td>
+<td>VR discrete choices interpret and select performance-constrained Pareto designs. Fixed geometry sets, visual presentation and choice budgets support separate daylight, energy, choice-probability and long-term use-feedback metrics.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117116">A Non-Invasive stacked ensemble framework with shadow correction for Cost-Effective daylight illuminance prediction in buildings</a></td>
+<td>Parametric scenes and obstruction correction → Instantaneous illuminance</td>
+<td></td>
+<td>Regional illuminance error; shadow ablation; calibration cost; transfer</td>
+<td>Base stacking and BIC-guided regional shadow correction receive separate evaluations; training-data origin and deployment sensing requirements are recorded independently. A fixed predictor supports obstruction and correction-information tests through regional error, calibration cost and new-setting performance.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.3390/app16062757">Machine Learning for Daylight Performance Prediction</a></td>
+<td>Room parameters and sensor position → UDI and DF</td>
+<td>5 validation folds</td>
+<td>Daylight prediction; room-level validation; geometry/climate transfer</td>
+<td>Side-lit offices within a bounded geometry range define the design task. Five-fold results accompany room-level split definitions. Fixed simulation/training budgets support geometry-type, exterior-obstruction and climate comparisons, with sensor-point and room units recorded separately.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2025.116801">Learning personalized visual comfort: A data-driven adaptive shading control framework using artificial intelligence</a></td>
+<td>Blind overrides and illuminance/glare → Personal ranges and actions</td>
+<td>4860 simulated profiles; 1 field occupants</td>
+<td>Override mismatch; simulated acceptance; explicit preference; adaptation</td>
+<td>The 4,860 simulated profiles and preliminary one-occupant field test have separate scopes. Approximately 70% mismatch reduction and 68%→83% acceptance mainly concern simulation. Override events, inactive periods and explicit preferences can be reported with cross-person adaptation budgets.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2025.114141">Physical embedding on building surface spatial relationships shows better performance in graph-based daylight prediction</a></td>
+<td>Hierarchical geometry and propagation angles → Daylight performance</td>
+<td>1764 parametric office buildings</td>
+<td>Daylight-field error; graph/feature ablation; geometry/climate transfer</td>
+<td>Radiance simulations of 1,764 parametric office buildings supply labels; space–surface–glass graphs and dihedral angles supply geometry. Matched data and capacity support relation, angle and material-feature ablations, followed by geometry/climate transfer.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2025.113761">Toward AI-assisted, human-centered daylighting operation: Non-invasive daylighting preference evaluation using deep learning</a></td>
+<td>Paired adjacent visual conditions → Personal preference class</td>
+<td>4 participants; 10 HDR cameras</td>
+<td>Paired preference; person/event/workstation split; office transfer</td>
+<td>Four participants and ten HDR cameras support paired preference learning for adjacent visual conditions. Person, paired-event and workstation splits support separate near-/far-window results, followed by independent-office evaluation.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.autcon.2025.106582">Automatic evaluation and analysis of indoor visual comfort for sustainable building design using interpretable ensemble learning</a></td>
+<td>Simulated daylight and glare indicators → Joint visual-comfort evaluation</td>
+<td></td>
+<td>Simulated metric error; IQR retention; high-glare coverage; human validation</td>
+<td>Ensembles fit simulated daylight/glare labels and SHAP describes attribution. Fixed labels and budgets support IQR retention, high-glare coverage and per-metric errors, with subjective occupant evaluation as an independent external layer.</td>
+</tr>
+</tbody>
+</table></main></body></html>

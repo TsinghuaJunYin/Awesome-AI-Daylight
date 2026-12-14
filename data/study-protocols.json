@@ -1,0 +1,3443 @@
+[
+  {
+    "id": "vertical-illuminance-anfis-2026-protocol",
+    "paper_id": "vertical-illuminance-anfis-2026",
+    "resource_type": "study protocol",
+    "task": "Outdoor vertical illuminance",
+    "input": "DNI, DHI, and incidence cosine",
+    "output": "Vertical illuminance",
+    "scale": "1 stations; 4 facade_orientations; 6 independent_test_years",
+    "unit": "stations; facade_orientations; independent_test_years",
+    "quantities": [
+      {
+        "unit": "stations",
+        "value": 1
+      },
+      {
+        "unit": "facade_orientations",
+        "value": 4
+      },
+      {
+        "unit": "independent_test_years",
+        "value": 6
+      }
+    ],
+    "origin": "Four facade orientations at one station",
+    "annotation": "",
+    "train_validation_test_split": "Train: 2024; independent tests: 2019–2023 and2025",
+    "generalization_split": "Cross-year, same station",
+    "leakage_control": "",
+    "metrics": "year-wise vertical-illuminance error",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.118361",
+    "reported_results": "",
+    "protocol_notes": ""
+  },
+  {
+    "id": "aperture-aware-glod-2026-protocol",
+    "paper_id": "aperture-aware-glod-2026",
+    "resource_type": "study protocol",
+    "task": "Directional annual illumination and geometry detail",
+    "input": "Geometry detail and apertures",
+    "output": "Directional annual illumination",
+    "scale": "2 rooms",
+    "unit": "rooms",
+    "quantities": [
+      {
+        "unit": "rooms",
+        "value": 2
+      }
+    ],
+    "origin": "Two rooms with different aperture arrangements",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "TAI; workplane and head-direction error",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "https://doi.org/10.4121/aea693b6-6626-4862-a09c-2d4d0753d6f2",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115367",
+    "reported_results": "",
+    "protocol_notes": ""
+  },
+  {
+    "id": "homeoffice-obstruction-tree-2026-protocol",
+    "paper_id": "homeoffice-obstruction-tree-2026",
+    "resource_type": "study protocol",
+    "task": "Multi-criterion home-office daylight classification",
+    "input": "Home-office design and obstruction",
+    "output": "Visual-performance classes",
+    "scale": "11040 parametric scenarios",
+    "unit": "parametric scenarios",
+    "quantities": [
+      {
+        "unit": "parametric scenarios",
+        "value": 11040
+      }
+    ],
+    "origin": "Home offices under neighboring obstructions",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Daylight/glare outcomes; obstruction groups; rule stability",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "First online: 2026-09-20 · Publication / issue: 2026-12",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115291",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115291",
+    "reported_results": "",
+    "protocol_notes": "The 11,040 parametric scenarios define the rule-learning domain. Fixed cities, materials and solvers support obstruction-grouped comparisons of low-obstruction glare, high-obstruction daylight shortage and rule stability in new parameter domains.",
+    "comparison_design": "The 11,040 parametric scenarios define the rule-learning domain. Fixed cities, materials and solvers support obstruction-grouped comparisons of low-obstruction glare, high-obstruction daylight shortage and rule stability in new parameter domains."
+  },
+  {
+    "id": "multimodal-dimming-control-2026-protocol",
+    "paper_id": "multimodal-dimming-control-2026",
+    "resource_type": "study protocol",
+    "task": "Electric-light fields and dimming decisions",
+    "input": "Luminaire configuration and current total illuminance",
+    "output": "Electric-light field and dimming action",
+    "scale": "24 annual_numerical_cases",
+    "unit": "annual_numerical_cases",
+    "quantities": [
+      {
+        "unit": "annual_numerical_cases",
+        "value": 24
+      }
+    ],
+    "origin": "Integrated daylight and electric lighting",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "lighting energy; illuminance compliance",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115203",
+    "reported_results": "33.8% lighting savings versus half power; 86.89% comfortable-illuminance proportion under shading",
+    "protocol_notes": "Field-validated simulation; 24 annual numerical cases; surrogate predicts electric-light contribution"
+  },
+  {
+    "id": "solarlab-control-metrics-2026-protocol",
+    "paper_id": "solarlab-control-metrics-2026",
+    "resource_type": "study protocol",
+    "task": "Workplane illuminance and threshold decisions",
+    "input": "Ceiling sensor observations",
+    "output": "Workplane illuminance and dimming decision",
+    "scale": "8 observation months; 5 sampling interval minutes; 7 model families; 2 ceiling sensors",
+    "unit": "observation months; sampling interval minutes; model families; ceiling sensors",
+    "quantities": [
+      {
+        "unit": "observation months",
+        "value": 8
+      },
+      {
+        "unit": "sampling interval minutes",
+        "value": 5
+      },
+      {
+        "unit": "model families",
+        "value": 7
+      },
+      {
+        "unit": "ceiling sensors",
+        "value": 2
+      }
+    ],
+    "origin": "SolarLab and classroom T220",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Regression error; control-range error; threshold decisions; sensor location",
+    "baseline_protocol": "Seven models and two sensor positions",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-09-30",
+    "official_url": "https://doi.org/10.1016/j.energy.2026.141903",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.energy.2026.141903",
+    "reported_results": "",
+    "protocol_notes": "Eight months of five-minute SolarLab data compare seven models and two ceiling sensors. Full-range regression, the 300–1000 lux control range and 500 lux threshold decisions receive separate scores, including dimming-error direction and sensor location.",
+    "comparison_design": "Eight months of five-minute SolarLab data compare seven models and two ceiling sensors. Full-range regression, the 300–1000 lux control range and 500 lux threshold decisions receive separate scores, including dimming-error direction and sensor location."
+  },
+  {
+    "id": "whitebox-passive-blind-dt-2026-protocol",
+    "paper_id": "whitebox-passive-blind-dt-2026",
+    "resource_type": "study protocol",
+    "task": "Predictive blind configurations and heat transfer",
+    "input": "White-box model, monitoring, and forecast",
+    "output": "Blind action and window heat transfer",
+    "scale": "14 implemented_periods; 256 max_configurations_per_room",
+    "unit": "implemented_periods; max_configurations_per_room",
+    "quantities": [
+      {
+        "unit": "implemented_periods",
+        "value": 14
+      },
+      {
+        "unit": "max_configurations_per_room",
+        "value": 256
+      }
+    ],
+    "origin": "Teaching building without active cooling",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "net window heat transfer; indicative daylight",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117799",
+    "reported_results": "",
+    "protocol_notes": ""
+  },
+  {
+    "id": "urban-facade-room-gis-2026-protocol",
+    "paper_id": "urban-facade-room-gis-2026",
+    "resource_type": "study protocol",
+    "task": "Urban annual-daylight mapping",
+    "input": "Urban GIS and facade-room prototypes",
+    "output": "Mapped annual daylight",
+    "scale": "100 prototypes; 29000 mapped_facades_approx",
+    "unit": "prototypes; mapped_facades_approx",
+    "quantities": [
+      {
+        "unit": "prototypes",
+        "value": 100
+      },
+      {
+        "unit": "mapped_facades_approx",
+        "value": 29000
+      }
+    ],
+    "origin": "Central Catania, Italy",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "annual daylight indicators",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114971",
+    "reported_results": "",
+    "protocol_notes": ""
+  },
+  {
+    "id": "multiwindow-da-combine-2026-protocol",
+    "paper_id": "multiwindow-da-combine-2026",
+    "resource_type": "study protocol",
+    "task": "Combining annual DA from individual windows",
+    "input": "Single-window and morning/afternoon DA",
+    "output": "Combined-window DA",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "Open rooms and varied plan geometry",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Single/multi-window DA; hourly-reference agreement; geometry transfer",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-08",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117687",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117687",
+    "reported_results": "R2 approximately0.90 simple symmetric space; 0.57 L-shaped space",
+    "protocol_notes": "Single-window DA, morning/afternoon components and multi-window combinations define distinct outputs. A common hourly reference supports tests of combination approximations and thresholding, grouped by symmetric/L-shaped rooms, climate and time settings.",
+    "comparison_design": "Single-window DA, morning/afternoon components and multi-window combinations define distinct outputs. A common hourly reference supports tests of combination approximations and thresholding, grouped by symmetric/L-shaped rooms, climate and time settings."
+  },
+  {
+    "id": "reactive-pv-spatial-control-2026-protocol",
+    "paper_id": "reactive-pv-spatial-control-2026",
+    "resource_type": "study protocol",
+    "task": "Daylight, glare, view, and PV control",
+    "input": "PV shading geometry and current conditions",
+    "output": "Daylight, glare, view, and PV decisions",
+    "scale": "255 shading configurations",
+    "unit": "shading configurations",
+    "quantities": [
+      {
+        "unit": "shading configurations",
+        "value": 255
+      }
+    ],
+    "origin": "Dynamic PV-integrated window shading",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Spatial daylight; glare; view; PV generation; net energy; control",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-07-15",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114718",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114718",
+    "reported_results": "",
+    "protocol_notes": "The 255 translation/rotation configurations support spatial daylight/glare prediction. Fixed window geometry, PV accounting and baseline control separate surrogate accuracy, view, generation, lighting and annual net energy, followed by field closed-loop evaluation.",
+    "comparison_design": "The 255 translation/rotation configurations support spatial daylight/glare prediction. Fixed window geometry, PV accounting and baseline control separate surrogate accuracy, view, generation, lighting and annual net energy, followed by field closed-loop evaluation."
+  },
+  {
+    "id": "multipoint-lstm-xgboost-2026-protocol",
+    "paper_id": "multipoint-lstm-xgboost-2026",
+    "resource_type": "study protocol",
+    "task": "Multi-point indoor illuminance",
+    "input": "Multi-point time series",
+    "output": "Indoor illuminance",
+    "scale": "3 measurement years; 340312 measurement records; 5 models",
+    "unit": "measurement years; measurement records; models",
+    "quantities": [
+      {
+        "unit": "measurement years",
+        "value": 3
+      },
+      {
+        "unit": "measurement records",
+        "value": 340312
+      },
+      {
+        "unit": "models",
+        "value": 5
+      }
+    ],
+    "origin": "Window-side, middle, and corridor-side zones",
+    "annotation": "",
+    "train_validation_test_split": "Chronological split",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Location-specific error; chronological performance; weather/building transfer",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-07",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117579",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117579",
+    "reported_results": "",
+    "protocol_notes": "Three years of 340,312 measurements use chronological splits. Five models receive separate window-side and corridor-side evaluations. Fixed horizons and locations support seasonal, weather, sensor-drift and new-building tests with location-specific errors.",
+    "comparison_design": "Three years of 340,312 measurements use chronological splits. Five models receive separate window-side and corridor-side evaluations. Fixed horizons and locations support seasonal, weather, sensor-drift and new-building tests with location-specific errors."
+  },
+  {
+    "id": "mhf-partitioned-da-2026-protocol",
+    "paper_id": "mhf-partitioned-da-2026",
+    "resource_type": "study protocol",
+    "task": "Annual DA fields for partitioned rooms",
+    "input": "Partition geometry and encoded conditions",
+    "output": "Annual DA field",
+    "scale": "3 physical-field channels; 3 semantic-mask channels",
+    "unit": "physical-field channels; semantic-mask channels",
+    "quantities": [
+      {
+        "unit": "physical-field channels",
+        "value": 3
+      },
+      {
+        "unit": "semantic-mask channels",
+        "value": 3
+      }
+    ],
+    "origin": "Radiance labels; procedural partitioned single-room geometry",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "DA-field error; partition/obstruction regions; climate transfer",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-07",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117541",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117541",
+    "reported_results": "",
+    "protocol_notes": "The current task uses Guangzhou climate and unobstructed exteriors. Three physical-field and three semantic-mask channels provide separate encodings. Fixed layout splits support additional exterior-obstruction, shading and climate tests using DA-field and occluded-region errors.",
+    "comparison_design": "The current task uses Guangzhou climate and unobstructed exteriors. Three physical-field and three semantic-mask channels provide separate encodings. Fixed layout splits support additional exterior-obstruction, shading and climate tests using DA-field and occluded-region errors."
+  },
+  {
+    "id": "nyc-daylight-view-privacy-2026-protocol",
+    "paper_id": "nyc-daylight-view-privacy-2026",
+    "resource_type": "study protocol",
+    "task": "Daylight, window views, and privacy",
+    "input": "New York residential geometry",
+    "output": "Daylight, view, and privacy indicators",
+    "scale": "10420 rooms",
+    "unit": "rooms",
+    "quantities": [
+      {
+        "unit": "rooms",
+        "value": 10420
+      }
+    ],
+    "origin": "10,420 New York residential rooms",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "RDS; Viewscore; PSAR",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114680",
+    "reported_results": "",
+    "protocol_notes": ""
+  },
+  {
+    "id": "reflected-glare-xgboost-2026-protocol",
+    "paper_id": "reflected-glare-xgboost-2026",
+    "resource_type": "study protocol",
+    "task": "Reflected-daylight DGP prediction",
+    "input": "Building and solar geometry",
+    "output": "Reflected-glare DGP",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "Urban residences and reflecting facades",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "DGP RMSE; attribution; human glare feedback; end-to-end time",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-06-25",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114621",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114621",
+    "reported_results": "DGP RMSE0.0413; model evaluation0.87 ms",
+    "protocol_notes": "Reported DGP RMSE is 0.0413; SHAP describes attribution to features such as incidence and solid angles. Simulation-label fitting, occupant glare responses and end-to-end computational cost can be reported separately; 0.87 ms concerns model evaluation.",
+    "comparison_design": "Reported DGP RMSE is 0.0413; SHAP describes attribution to features such as incidence and solid angles. Simulation-label fitting, occupant glare responses and end-to-end computational cost can be reported separately; 0.87 ms concerns model evaluation."
+  },
+  {
+    "id": "interlab-daytime-glare-2026-protocol",
+    "paper_id": "interlab-daytime-glare-2026",
+    "resource_type": "study protocol",
+    "task": "Daytime effects on subjective glare",
+    "input": "Matched daylight stimuli and subjective reports",
+    "output": "Daytime glare response",
+    "scale": "3 countries; 2000 resampled_datasets_per_site",
+    "unit": "countries; resampled_datasets_per_site",
+    "quantities": [
+      {
+        "unit": "countries",
+        "value": 3
+      },
+      {
+        "unit": "resampled_datasets_per_site",
+        "value": 2000
+      }
+    ],
+    "origin": "Controlled daylight experiments in three countries",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Bayesian ordinal analysis",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117470",
+    "reported_results": "",
+    "protocol_notes": "2000 datasets per site are resamples; retain participant/session/site identities"
+  },
+  {
+    "id": "entryway-hdr-regression-2026-protocol",
+    "paper_id": "entryway-hdr-regression-2026",
+    "resource_type": "study protocol",
+    "task": "Luminance across entryway transitions",
+    "input": "Entryway geometry, view, and time",
+    "output": "Luminance distribution",
+    "scale": "8 entryway design types; 288 HDR images",
+    "unit": "entryway design types; HDR images",
+    "quantities": [
+      {
+        "unit": "entryway design types",
+        "value": 8
+      },
+      {
+        "unit": "HDR images",
+        "value": 288
+      }
+    ],
+    "origin": "Eight entry-shading designs",
+    "annotation": "Radial-basis interpolation expands original simulated HDR material",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Luminance RMSE; image/time/design holdout; augmentation sensitivity",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-05-15",
+    "official_url": "https://doi.org/10.1016/j.jobe.2026.116224",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.jobe.2026.116224",
+    "reported_results": "Measured HDR versus Radiance RMSE21 cd/m²",
+    "protocol_notes": "Eight entryway designs produce 288 fisheye HDR images, with radial-basis interpolation for annual augmentation. Original-image, time and design holdouts can be separated. The 21 cd/m² RMSE compares measured HDR with Radiance luminance; learned predictions receive separate metrics.",
+    "comparison_design": "Eight entryway designs produce 288 fisheye HDR images, with radial-basis interpolation for annual augmentation. Original-image, time and design holdouts can be separated. The 21 cd/m² RMSE compares measured HDR with Radiance luminance; learned predictions receive separate metrics."
+  },
+  {
+    "id": "modular-facade-gan-moo-2026-protocol",
+    "paper_id": "modular-facade-gan-moo-2026",
+    "resource_type": "study protocol",
+    "task": "DA, glare autonomy, and thermal-comfort fields",
+    "input": "Facade-aperture image",
+    "output": "DA, glare autonomy, and thermal fields",
+    "scale": "12 panel-grid rows; 18 panel-grid columns; 3 spatial layouts",
+    "unit": "panel-grid rows; panel-grid columns; spatial layouts",
+    "quantities": [
+      {
+        "unit": "panel-grid rows",
+        "value": 12
+      },
+      {
+        "unit": "panel-grid columns",
+        "value": 18
+      },
+      {
+        "unit": "spatial layouts",
+        "value": 3
+      }
+    ],
+    "origin": "Singapore teaching-building offices",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "DA; glare autonomy; thermal comfort; evaluation/end-to-end cost",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-05-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114475",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114475",
+    "reported_results": "",
+    "protocol_notes": "A 12×18 panel grid and three spatial layouts define the Singapore teaching-building case. Fixed search and high-fidelity budgets separate per-evaluation runtime, end-to-end time, DA, glare and thermal comfort, including re-simulation of selected designs.",
+    "comparison_design": "A 12×18 panel grid and three spatial layouts define the Singapore teaching-building case. Fixed search and high-fidelity budgets separate per-evaluation runtime, end-to-end time, DA, glare and thermal comfort, including re-simulation of selected designs."
+  },
+  {
+    "id": "office-task-illuminance-perception-2026-protocol",
+    "paper_id": "office-task-illuminance-perception-2026",
+    "resource_type": "study protocol",
+    "task": "Task-dependent visual perception",
+    "input": "Paper/VDT tasks and measured light",
+    "output": "Visual perception",
+    "scale": "18 participants; 2 task_types",
+    "unit": "participants; task_types",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 18
+      },
+      {
+        "unit": "task_types",
+        "value": 2
+      }
+    ],
+    "origin": "Office mock-up with eighteen young participants",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "horizontal and vertical illuminance; subjective ratings",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.jobe.2026.116225",
+    "reported_results": "Paper: 750–1500 lux horizontal; VDT: 500–2000 lux vertical",
+    "protocol_notes": ""
+  },
+  {
+    "id": "window-image-control-sensing-2026-protocol",
+    "paper_id": "window-image-control-sensing-2026",
+    "resource_type": "study protocol",
+    "task": "Window-image workplane illuminance",
+    "input": "Window crop, coordinates, and time",
+    "output": "Workplane illuminance",
+    "scale": "17344 samples; 11 field days",
+    "unit": "samples; field days",
+    "quantities": [
+      {
+        "unit": "samples",
+        "value": 17344
+      },
+      {
+        "unit": "field days",
+        "value": 11
+      }
+    ],
+    "origin": "South-facing office test room in Guangzhou",
+    "annotation": "",
+    "train_validation_test_split": "Day-wise holdout and independent new day",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Daily/weather-group error; R2; threshold/control error",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-05",
+    "official_url": "https://doi.org/10.1016/j.jobe.2026.116166",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.jobe.2026.116166",
+    "reported_results": "Five models have negative R2 on held-out cloudy days",
+    "protocol_notes": "The 17,344 samples come from 11 field days; day-held-out and independent-new-day tests remain separate. Weather-day and room grouping retain negative R2 under overcast holdout, alongside threshold decisions, image conditions and control error.",
+    "comparison_design": "The 17,344 samples come from 11 field days; day-held-out and independent-new-day tests remain separate. Weather-day and room grouping retain negative R2 under overcast holdout, alongside threshold decisions, image conditions and control error."
+  },
+  {
+    "id": "kriging-markov-sparse-2026-protocol",
+    "paper_id": "kriging-markov-sparse-2026",
+    "resource_type": "study protocol",
+    "task": "Sparse-space and short-horizon daylight prediction",
+    "input": "Sparse sensors and limited history",
+    "output": "Unmeasured-position and future illuminance",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "Sensor-limited office space",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Spatial/time prediction error; sensor/history budget; fixed-controller outcomes",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-05",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114465",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114465",
+    "reported_results": "",
+    "protocol_notes": "Unmeasured spatial locations and near-future times form two prediction targets. Explicit sensor counts/layouts, history and horizons support separate Kriging, Markov and combined-model tests, followed by evaluation with a fixed controller.",
+    "comparison_design": "Unmeasured spatial locations and near-future times form two prediction targets. Explicit sensor counts/layouts, history and horizons support separate Kriging, Markov and combined-model tests, followed by evaluation with a fixed controller."
+  },
+  {
+    "id": "spatial-spectral-open-sensing-2026-protocol",
+    "paper_id": "spatial-spectral-open-sensing-2026",
+    "resource_type": "study protocol",
+    "task": "Spectral and spatial light monitoring",
+    "input": "Synchronized spectrometer and fisheye camera",
+    "output": "Spectral and luminance observations",
+    "scale": "21 spectral_channels",
+    "unit": "spectral_channels",
+    "quantities": [
+      {
+        "unit": "spectral_channels",
+        "value": 21
+      }
+    ],
+    "origin": "Long-term static indoor monitoring",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "spectral MAPE; luminance MAPE",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114364",
+    "reported_results": "SpectralMAPE9.3%; camera-luminanceMAPE4.1%",
+    "protocol_notes": ""
+  },
+  {
+    "id": "bim-gis-daylight-cloud-2026-protocol",
+    "paper_id": "bim-gis-daylight-cloud-2026",
+    "resource_type": "study protocol",
+    "task": "Room-level DA, sDA, UDI, and aperture proxies",
+    "input": "BIM, GIS, room, and surrounding geometry",
+    "output": "Room daylight and aperture proxies",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "Building interiors with urban surroundings",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "DA; sDA; UDI; SBI",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114376",
+    "reported_results": "",
+    "protocol_notes": ""
+  },
+  {
+    "id": "stacking-shadow-correction-2026-protocol",
+    "paper_id": "stacking-shadow-correction-2026",
+    "resource_type": "study protocol",
+    "task": "Instantaneous illuminance under obstruction",
+    "input": "Parametric scenes and obstruction correction",
+    "output": "Instantaneous illuminance",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "Parametric indoor-lighting scenes",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Regional illuminance error; shadow ablation; calibration cost; transfer",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-04",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117116",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117116",
+    "reported_results": "",
+    "protocol_notes": "Base stacking and BIC-guided regional shadow correction receive separate evaluations; training-data origin and deployment sensing requirements are recorded independently. A fixed predictor supports obstruction and correction-information tests through regional error, calibration cost and new-setting performance.",
+    "comparison_design": "Base stacking and BIC-guided regional shadow correction receive separate evaluations; training-data origin and deployment sensing requirements are recorded independently. A fixed predictor supports obstruction and correction-information tests through regional error, calibration cost and new-setting performance."
+  },
+  {
+    "id": "dayann-workflow-2026-protocol",
+    "paper_id": "dayann-workflow-2026",
+    "resource_type": "study protocol",
+    "task": "UDI and daylight-factor prediction",
+    "input": "Room parameters and sensor position",
+    "output": "UDI and DF",
+    "scale": "5 validation folds",
+    "unit": "validation folds",
+    "quantities": [
+      {
+        "unit": "validation folds",
+        "value": 5
+      }
+    ],
+    "origin": "Side-lit office with 288 simulated cases",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Daylight prediction; room-level validation; geometry/climate transfer",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-03-13",
+    "official_url": "https://doi.org/10.3390/app16062757",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.3390/app16062757",
+    "reported_results": "",
+    "protocol_notes": "Side-lit offices within a bounded geometry range define the design task. Five-fold results accompany room-level split definitions. Fixed simulation/training budgets support geometry-type, exterior-obstruction and climate comparisons, with sensor-point and room units recorded separately.",
+    "comparison_design": "Side-lit offices within a bounded geometry range define the design task. Five-fold results accompany room-level split definitions. Fixed simulation/training budgets support geometry-type, exterior-obstruction and climate comparisons, with sensor-point and room units recorded separately."
+  },
+  {
+    "id": "urban-nocturnal-melanopic-2026-protocol",
+    "paper_id": "urban-nocturnal-melanopic-2026",
+    "resource_type": "study protocol",
+    "task": "Nocturnal pedestrian melanopic EDI",
+    "input": "Nighttime spectra and urban variables",
+    "output": "Pedestrian melanopic EDI",
+    "scale": "14 sites; 652 spectral_points",
+    "unit": "sites; spectral_points",
+    "quantities": [
+      {
+        "unit": "sites",
+        "value": 14
+      },
+      {
+        "unit": "spectral_points",
+        "value": 652
+      }
+    ],
+    "origin": "Fourteen Nanjing urban sites",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114276",
+    "reported_results": "",
+    "protocol_notes": ""
+  },
+  {
+    "id": "glazing-spectral-prototypes-2026-protocol",
+    "paper_id": "glazing-spectral-prototypes-2026",
+    "resource_type": "study protocol",
+    "task": "Glazing spectra, sDA, sCDA, and energy",
+    "input": "Glazing spectra and climate conditions",
+    "output": "Energy, sDA, and sCDA",
+    "scale": "6269 IGDB_spectra; 25 representative_profiles",
+    "unit": "IGDB_spectra; representative_profiles",
+    "quantities": [
+      {
+        "unit": "IGDB_spectra",
+        "value": 6269
+      },
+      {
+        "unit": "representative_profiles",
+        "value": 25
+      }
+    ],
+    "origin": "Four ENERGY STAR climate zones",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "representative coverage; sDA; sCDA",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114239",
+    "reported_results": "Average prototype coverage70.1%",
+    "protocol_notes": "sCDA is article-defined; retain separate standard sDA"
+  },
+  {
+    "id": "personalized-shading-overrides-2026-protocol",
+    "paper_id": "personalized-shading-overrides-2026",
+    "resource_type": "study protocol",
+    "task": "Personal illuminance and DGP preferences",
+    "input": "Blind overrides and illuminance/glare",
+    "output": "Personal ranges and actions",
+    "scale": "4860 simulated profiles; 1 field occupants",
+    "unit": "simulated profiles; field occupants",
+    "quantities": [
+      {
+        "unit": "simulated profiles",
+        "value": 4860
+      },
+      {
+        "unit": "field occupants",
+        "value": 1
+      }
+    ],
+    "origin": "Simulated personas and one field occupant",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Override mismatch; simulated acceptance; explicit preference; adaptation",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-02-01",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2025.116801",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2025.116801",
+    "reported_results": "Approximately70%mismatch reduction and68%→83%acceptance mainly simulated",
+    "protocol_notes": "The 4,860 simulated profiles and preliminary one-occupant field test have separate scopes. Approximately 70% mismatch reduction and 68%→83% acceptance mainly concern simulation. Override events, inactive periods and explicit preferences can be reported with cross-person adaptation budgets.",
+    "comparison_design": "The 4,860 simulated profiles and preliminary one-occupant field test have separate scopes. Approximately 70% mismatch reduction and 68%→83% acceptance mainly concern simulation. Override events, inactive periods and explicit preferences can be reported with cross-person adaptation budgets."
+  },
+  {
+    "id": "scan-to-daylight-geometry-2026-protocol",
+    "paper_id": "scan-to-daylight-geometry-2026",
+    "resource_type": "study protocol",
+    "task": "Geometry reconstruction for annual daylight",
+    "input": "Point clouds",
+    "output": "Reconstructed geometry and daylight",
+    "scale": "4 rooms",
+    "unit": "rooms",
+    "quantities": [
+      {
+        "unit": "rooms",
+        "value": 4
+      }
+    ],
+    "origin": "Four rooms with varied complexity",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "geometry distance; sDA; ASE; UDIa; DGP",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2025.114045",
+    "reported_results": "sDA/ASE deviation below6% can accompany localUDIa deviation near40%",
+    "protocol_notes": ""
+  },
+  {
+    "id": "cugerlight-physical-graph-2026-protocol",
+    "paper_id": "cugerlight-physical-graph-2026",
+    "resource_type": "study protocol",
+    "task": "Graph-based daylight performance",
+    "input": "Hierarchical geometry and propagation angles",
+    "output": "Daylight performance",
+    "scale": "1764 parametric office buildings",
+    "unit": "parametric office buildings",
+    "quantities": [
+      {
+        "unit": "parametric office buildings",
+        "value": 1764
+      }
+    ],
+    "origin": "1,764 parametric office buildings",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Daylight-field error; graph/feature ablation; geometry/climate transfer",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-02",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2025.114141",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2025.114141",
+    "reported_results": "",
+    "protocol_notes": "Radiance simulations of 1,764 parametric office buildings supply labels; space–surface–glass graphs and dihedral angles supply geometry. Matched data and capacity support relation, angle and material-feature ablations, followed by geometry/climate transfer.",
+    "comparison_design": "Radiance simulations of 1,764 parametric office buildings supply labels; space–surface–glass graphs and dihedral angles supply geometry. Matched data and capacity support relation, angle and material-feature ablations, followed by geometry/climate transfer."
+  },
+  {
+    "id": "nonintrusive-hdr-preference-2026-protocol",
+    "paper_id": "nonintrusive-hdr-preference-2026",
+    "resource_type": "study protocol",
+    "task": "Personal paired-condition daylight preference",
+    "input": "Paired adjacent visual conditions",
+    "output": "Personal preference class",
+    "scale": "4 participants; 10 HDR cameras",
+    "unit": "participants; HDR cameras",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 4
+      },
+      {
+        "unit": "HDR cameras",
+        "value": 10
+      }
+    ],
+    "origin": "Four occupants and ten HDR cameras",
+    "annotation": "Adjacent-condition paired preference labels",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Paired preference; person/event/workstation split; office transfer",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-01-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2025.113761",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2025.113761",
+    "reported_results": "",
+    "protocol_notes": "Four participants and ten HDR cameras support paired preference learning for adjacent visual conditions. Person, paired-event and workstation splits support separate near-/far-window results, followed by independent-office evaluation.",
+    "comparison_design": "Four participants and ten HDR cameras support paired preference learning for adjacent visual conditions. Person, paired-event and workstation splits support separate near-/far-window results, followed by independent-office evaluation."
+  },
+  {
+    "id": "ivc-stacking-shap-2026-protocol",
+    "paper_id": "ivc-stacking-shap-2026",
+    "resource_type": "study protocol",
+    "task": "Joint daylight and glare indicators",
+    "input": "Simulated daylight and glare indicators",
+    "output": "Joint visual-comfort evaluation",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "Parametric rooms across orientations and cities",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Simulated metric error; IQR retention; high-glare coverage; human validation",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "First online: 2025-10-12 · Publication / issue: 2026-01",
+    "official_url": "https://doi.org/10.1016/j.autcon.2025.106582",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.autcon.2025.106582",
+    "reported_results": "",
+    "protocol_notes": "Ensembles fit simulated daylight/glare labels and SHAP describes attribution. Fixed labels and budgets support IQR retention, high-glare coverage and per-metric errors, with subjective occupant evaluation as an independent external layer.",
+    "comparison_design": "Ensembles fit simulated daylight/glare labels and SHAP describes attribution. Fixed labels and budgets support IQR retention, high-glare coverage and per-metric errors, with subjective occupant evaluation as an independent external layer."
+  },
+  {
+    "id": "dppt-multicity-office-2025-protocol",
+    "paper_id": "dppt-multicity-office-2025",
+    "resource_type": "study protocol",
+    "task": "Early-design sDA and ASE prediction",
+    "input": "Geometry, latitude, and clearness index",
+    "output": "sDA and ASE",
+    "scale": "100 training_cities; 367254 simulation_cases",
+    "unit": "training_cities; simulation_cases",
+    "quantities": [
+      {
+        "unit": "training_cities",
+        "value": 100
+      },
+      {
+        "unit": "simulation_cases",
+        "value": 367254
+      }
+    ],
+    "origin": "Parametric offices across 100 training cities",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "sDA; ASE",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.jobe.2025.113496",
+    "reported_results": "",
+    "protocol_notes": ""
+  },
+  {
+    "id": "sparse-ceiling-transformer-diffusion-2025-protocol",
+    "paper_id": "sparse-ceiling-transformer-diffusion-2025",
+    "resource_type": "study protocol",
+    "task": "Workplane illuminance and eye-level DGI",
+    "input": "Sparse ceiling illuminance",
+    "output": "Workplane lux and eye-level DGI",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "Rooms with fixed or dynamic roller blinds",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "DGI>22 event error; illuminance MAE",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2024.112163",
+    "reported_results": "DGI>22 overall event error5.55% without blinds; 23.13% dynamic blinds",
+    "protocol_notes": "IlluminanceMAE restricted tosource range below3000 lux; event error distinct from missed-event rate"
+  },
+  {
+    "id": "mtl-light-df-chain-2026-protocol",
+    "paper_id": "mtl-light-df-chain-2026",
+    "resource_type": "study protocol",
+    "task": "Chained DF statistics and compliant depth",
+    "input": "Room/BIM geometry and optical conditions",
+    "output": "DF targets",
+    "scale": "384 factorial_cases; 4 output_tasks; 5 training_folds",
+    "unit": "factorial_cases; output_tasks; training_folds",
+    "quantities": [
+      {
+        "unit": "factorial_cases",
+        "value": 384
+      },
+      {
+        "unit": "output_tasks",
+        "value": 4
+      },
+      {
+        "unit": "training_folds",
+        "value": 5
+      }
+    ],
+    "origin": "Controlled side-lit office units",
+    "annotation": "",
+    "train_validation_test_split": "80/20 train/test; five-fold selection within training",
+    "generalization_split": "",
+    "leakage_control": "Out-of-fold preceding-task predictions; test labels reserved for final evaluation",
+    "metrics": "R2; MSE; RMSE; MAE; MAPE; range-normalized RMSE",
+    "baseline_protocol": "Single-task LightGBM, XGBoost, NeuralNetTorch and parallel multi-output comparison",
+    "budget": "",
+    "version_date": "",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://www.mdpi.com/2075-5309/16/10/2025",
+    "reported_results": "",
+    "protocol_notes": "Fixed optics; CIE overcast sky; DFdepth first continuous segment at paper threshold3.3%; workplane0.75 m; grid0.1 m"
+  },
+  {
+    "id": "segformer-obstruction-df-2026-protocol",
+    "paper_id": "segformer-obstruction-df-2026",
+    "resource_type": "study protocol",
+    "task": "Obstruction-conditioned DF fields and threshold regions",
+    "input": "Room/BIM geometry and optical conditions",
+    "output": "DF targets",
+    "scale": "20687 generated_rooms; 500 synthetic_reserved; 499 synthetic_scored; 18 project_buildings; 102 project_model_rooms; 90 low_DF_subset_rooms",
+    "unit": "generated_rooms; synthetic_reserved; synthetic_scored; project_buildings; project_model_rooms; low_DF_subset_rooms",
+    "quantities": [
+      {
+        "unit": "generated_rooms",
+        "value": 20687
+      },
+      {
+        "unit": "synthetic_reserved",
+        "value": 500
+      },
+      {
+        "unit": "synthetic_scored",
+        "value": 499
+      },
+      {
+        "unit": "project_buildings",
+        "value": 18
+      },
+      {
+        "unit": "project_model_rooms",
+        "value": 102
+      },
+      {
+        "unit": "low_DF_subset_rooms",
+        "value": 90
+      }
+    ],
+    "origin": "Synthetic rooms and Scandinavian building models",
+    "annotation": "",
+    "train_validation_test_split": "Synthetic holdout reserved before training; source reports500 reserved and499 scored; project validation102 rooms/18 buildings",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "DF MAE; threshold-area MAE and bias; quantized IoU; low-DF Compliance IoU",
+    "baseline_protocol": "Default-material versus custom-material variants",
+    "budget": "",
+    "version_date": "arXiv2610.33737 v1,2026-10-24",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://arxiv.org/abs/2610.33737",
+    "reported_results": "Low-DF subset n90: MAE0.105%DF; Compliance IoU0.883",
+    "protocol_notes": "Project geometry references are Radiance simulations; evaluation uses0.5 m wall exclusion; low-DF subset distinct from102 room total"
+  },
+  {
+    "id": "coordinate-conditioned-hdr-dgp-2026-protocol",
+    "paper_id": "coordinate-conditioned-hdr-dgp-2026",
+    "resource_type": "study protocol",
+    "task": "Spatial DGP from fixed HDR and location coordinates",
+    "input": "HDR image and position coordinates",
+    "output": "Window-facing DGP",
+    "scale": "1000 HDR_images; 12 predefined_locations; 4 locations_per_image; 4000 image_coordinate_samples",
+    "unit": "HDR_images; predefined_locations; locations_per_image; image_coordinate_samples",
+    "quantities": [
+      {
+        "unit": "HDR_images",
+        "value": 1000
+      },
+      {
+        "unit": "predefined_locations",
+        "value": 12
+      },
+      {
+        "unit": "locations_per_image",
+        "value": 4
+      },
+      {
+        "unit": "image_coordinate_samples",
+        "value": 4000
+      }
+    ],
+    "origin": "Classroom HDR; eye-level Evalglare reference; DSLR camera comparison",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "DGP R²; MSE; location error; end-to-end latency",
+    "baseline_protocol": "Two-stage camera/reference-DGP validation",
+    "budget": "",
+    "version_date": "Solar Energy318(2026)115035; issue2026-11-01",
+    "official_url": "https://doi.org/10.1016/j.solener.2026.115035",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.solener.2026.115035",
+    "reported_results": {
+      "test_R2": 0.92
+    },
+    "protocol_notes": "1000 HDR images are paired with four of twelve locations each, yielding4000 image–coordinate samples. Camera validation against DSLR precedes prediction against DGP references; test R² is 0.92. Images, positions and paired samples are distinct units."
+  },
+  {
+    "id": "modular-svr-daylight-control-2026-protocol",
+    "paper_id": "modular-svr-daylight-control-2026",
+    "resource_type": "study protocol",
+    "task": "Distributed daylight dimming from outdoor sensing",
+    "input": "Outdoor observations, geometry and solar position",
+    "output": "SVR workplane illuminance and zone dimming",
+    "scale": "230 collection_days; 2 workplane_positions; 6 luminaires; 42 office_area_m2",
+    "unit": "collection_days; workplane_positions; luminaires; office_area_m2",
+    "quantities": [
+      {
+        "unit": "collection_days",
+        "value": 230
+      },
+      {
+        "unit": "workplane_positions",
+        "value": 2
+      },
+      {
+        "unit": "luminaires",
+        "value": 6
+      },
+      {
+        "unit": "office_area_m2",
+        "value": 42
+      }
+    ],
+    "origin": "Public-building office; workplane lux-meter training/evaluation",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "illuminance prediction; artificial-lighting demand; installation/cost scenarios",
+    "baseline_protocol": "On/off reference; SVR open-loop; photosensor closed-loop",
+    "budget": "",
+    "version_date": "Firstonline2026-04-27; TOSN22(4)article32",
+    "official_url": "https://doi.org/10.1145/3798095",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1145/3798095",
+    "reported_results": {
+      "open_loop_demand_percent_of_on_off": 66.4,
+      "closed_loop_demand_percent_of_on_off": 56.4
+    },
+    "protocol_notes": "Data collection spans 230 days, two workplane positions and six luminaires. Predicted open-loop and closed-loop artificial-lighting demand are 66.4% and 56.4% of the on/off baseline; operational demand and illustrative ten-year cost assumptions are separate."
+  },
+  {
+    "id": "cm-mtan-residential-multiperformance-2026-protocol",
+    "paper_id": "cm-mtan-residential-multiperformance-2026",
+    "resource_type": "study protocol",
+    "task": "Multimodal joint prediction of residential performance",
+    "input": "Floorplans, text, numeric attributes and topology",
+    "output": "UDI, PMV, EUI and operational carbon",
+    "scale": "14 climate_cities; 5 climate_zones",
+    "unit": "climate_cities; climate_zones",
+    "quantities": [
+      {
+        "unit": "climate_cities",
+        "value": 14
+      },
+      {
+        "unit": "climate_zones",
+        "value": 5
+      }
+    ],
+    "origin": "RPLAN-derived geometry; about8000 multimodal performance-labelled samples",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "MAE; RMSE; R²; MAPE; CV-RMSE by target",
+    "baseline_protocol": "Multi-task baselines; modality/task-attention component ablations",
+    "budget": "",
+    "version_date": "Building and Environment298(2026)114603; issue2026-06-25",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114603",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114603",
+    "reported_results": "",
+    "protocol_notes": "The paper describes approximately 8000 synchronously labelled samples. Geometry derives from RPLAN and weather covers fourteen Chinese cities across five climate zones. Comparisons use multi-task baselines, component ablations and attention maps."
+  },
+  {
+    "id": "classroom-daylight-leave-climate-out-2026-protocol",
+    "paper_id": "classroom-daylight-leave-climate-out-2026",
+    "resource_type": "study protocol",
+    "task": "Cross-climate classroom daylight and energy surrogates",
+    "input": "Classroom design parameters and climate",
+    "output": "Daylight and energy performance",
+    "scale": "4 climate_zones",
+    "unit": "climate_zones",
+    "quantities": [
+      {
+        "unit": "climate_zones",
+        "value": 4
+      }
+    ],
+    "origin": "Simulation of US classrooms across four climates",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "Leave one climate out; four climates",
+    "leakage_control": "",
+    "metrics": "target-wise prediction; leave-one-climate-out transfer",
+    "baseline_protocol": "ML alternatives under leave-one-climate-out cross-validation",
+    "budget": "",
+    "version_date": "Firstonline2026-08-28; print2026-12-01",
+    "official_url": "https://doi.org/10.1061/JAEIED.AEENG-2272",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1061/JAEIED.AEENG-2272",
+    "reported_results": "",
+    "protocol_notes": "The four climates define transfer units. Random Forest leads daylight targets, while SVM and ANN lead energy targets. First online2026-08-28 and print2026-12-01 are retained separately."
+  },
+  {
+    "id": "multibranch-cnn-lstm-thermal-visual-2026-protocol",
+    "paper_id": "multibranch-cnn-lstm-thermal-visual-2026",
+    "resource_type": "study protocol",
+    "task": "Joint zonal temperature, humidity and illuminance prediction",
+    "input": "Zonal spatial and historical environmental features",
+    "output": "Temperature, relative humidity and illuminance",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "Spatially heterogeneous indoor environmental prediction",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "temperature RMSE°C; humidity RMSE%RH; illuminance RMSE lx",
+    "baseline_protocol": "Spatial clustering; hierarchical multibranch CNN-LSTM; SHAP-NMI analysis",
+    "budget": "",
+    "version_date": "Building and Environment294(2026)114378; issue2026-04-15",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114378",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114378",
+    "reported_results": {
+      "temperature_RMSE_C": 0.23,
+      "humidity_RMSE_percent_RH": 0.72,
+      "illuminance_RMSE_lx": 15.13
+    },
+    "protocol_notes": "Reported RMSEs are 0.23°C, 0.72%RH and 15.13 lx for temperature, relative humidity and illuminance. Targets retain their physical units; prediction errors and downstream control outcomes are evaluated as separate stages."
+  },
+  {
+    "id": "diffuse-illuminance-it2-uncertainty-2026-protocol",
+    "paper_id": "diffuse-illuminance-it2-uncertainty-2026",
+    "resource_type": "study protocol",
+    "task": "Diffuse horizontal illuminance and per-sample intervals",
+    "input": "DHI, solar altitude and zenith luminance",
+    "output": "Diffuse horizontal illuminance and prediction interval",
+    "scale": "1 measurement_stations; 1 sampling_interval_minutes; 1 training_years; 5 external_test_years; 95438 training_records",
+    "unit": "measurement_stations; sampling_interval_minutes; training_years; external_test_years; training_records",
+    "quantities": [
+      {
+        "unit": "measurement_stations",
+        "value": 1
+      },
+      {
+        "unit": "sampling_interval_minutes",
+        "value": 1
+      },
+      {
+        "unit": "training_years",
+        "value": 1
+      },
+      {
+        "unit": "external_test_years",
+        "value": 5
+      },
+      {
+        "unit": "training_records",
+        "value": 95438
+      }
+    ],
+    "origin": "Vaulx-en-Velin IDMP2019–2024",
+    "annotation": "",
+    "train_validation_test_split": "Train 2024; external tests 2019–2023",
+    "generalization_split": "Interannual, same station",
+    "leakage_control": "",
+    "metrics": "nRMSE; nMBE; nMAE; R²; coverage; interval semi-width klux",
+    "baseline_protocol": "Type1 ANFIS; quadratic regression; IT2 full/reduced inputs",
+    "budget": "",
+    "version_date": "Published2026-11-13; Journal of Daylighting13(2)751-769",
+    "official_url": "https://solarlits.com/article/jd-2026-00016",
+    "license_and_access": "ArticleCCBY4.0; measurement source access separately governed",
+    "paper_url": "https://solarlits.com/article/jd-2026-00016",
+    "reported_results": {
+      "nominal_coverage_percent": 95.45,
+      "external_coverage_percent_range": [
+        93.0,
+        96.24
+      ],
+      "mean_external_interval_semiwidth_klux_range": [
+        3.59,
+        4.14
+      ]
+    },
+    "protocol_notes": "Training uses 2024 and external tests 2019–2023 at the same station with one-minute records. Target coverage is 95.45%; test coverage ranges93.00%–96.24%.U denotes interval semi-width, averaging3.59–4.14 klux across test years."
+  },
+  {
+    "id": "multimodal-physiological-visual-comfort-2026-protocol",
+    "paper_id": "multimodal-physiological-visual-comfort-2026",
+    "resource_type": "study protocol",
+    "task": "Visual-comfort classification from environment, physiology and perception",
+    "input": "HDR, physiological and perceptual features",
+    "output": "Three-level visual comfort state",
+    "scale": "6 ensemble_classifiers; 3 comfort_classes",
+    "unit": "ensemble_classifiers; comfort_classes",
+    "quantities": [
+      {
+        "unit": "ensemble_classifiers",
+        "value": 6
+      },
+      {
+        "unit": "comfort_classes",
+        "value": 3
+      }
+    ],
+    "origin": "Naturally daylit university gymnasium; HRV, EDA, HDR and questionnaires",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "Leave one subject out",
+    "leakage_control": "",
+    "metrics": "classification accuracy; SHAP feature contributions",
+    "baseline_protocol": "Three tree and three boosting classifiers; leave-one-subject-out",
+    "budget": "",
+    "version_date": "OnlineFirst2026-10-08; Indoor and Built Environment",
+    "official_url": "https://doi.org/10.1177/1420326X261490703",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1177/1420326X261490703",
+    "reported_results": {
+      "LightGBM_accuracy_percent": 87.4
+    },
+    "protocol_notes": "Leave-one-subject-out validation targets three visual-comfort classes; LightGBM accuracy is 87.4%.Luminance structure, physiology and perceptual variables are organized by acquisition and prediction role."
+  },
+  {
+    "id": "vision-occupant-shading-control-2026-protocol",
+    "paper_id": "vision-occupant-shading-control-2026",
+    "resource_type": "study protocol",
+    "task": "Facial glare detection driving blind feedback",
+    "input": "Face video, outdoor illuminance and blind state",
+    "output": "Glare classification and blind actions",
+    "scale": "3 people; 2 light_source_directions; 2 light_change_states; 3 repeats_per_case; 36 control_trials; 18 glare_removal_trials; 18 reopening_trials",
+    "unit": "people; light_source_directions; light_change_states; repeats_per_case; control_trials; glare_removal_trials; reopening_trials",
+    "quantities": [
+      {
+        "unit": "people",
+        "value": 3
+      },
+      {
+        "unit": "light_source_directions",
+        "value": 2
+      },
+      {
+        "unit": "light_change_states",
+        "value": 2
+      },
+      {
+        "unit": "repeats_per_case",
+        "value": 3
+      },
+      {
+        "unit": "control_trials",
+        "value": 36
+      },
+      {
+        "unit": "glare_removal_trials",
+        "value": 18
+      },
+      {
+        "unit": "reopening_trials",
+        "value": 18
+      }
+    ],
+    "origin": "Laboratory artificial-light reproduction of single-office glare",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "glare removal success; reopening success; reaction time; subject judgment",
+    "baseline_protocol": "VGG16 transfer classifier; rule-based blind controller",
+    "budget": "",
+    "version_date": "E3S75704003(2026); conference2026-08-19/21",
+    "official_url": "https://doi.org/10.1051/e3sconf/202675704003",
+    "license_and_access": "Published paperCCBY4.0",
+    "paper_url": "https://doi.org/10.1051/e3sconf/202675704003",
+    "reported_results": {
+      "glare_removal_successes": 14,
+      "glare_removal_trials": 18,
+      "reopening_successes": 16,
+      "reopening_trials": 18
+    },
+    "protocol_notes": "BuildSim Nordic takes place in August 2026. Three people, two source directions, two light states and three repeats yield 36 trials. Glare removal succeeds14/18 and reopening16/18; human judgment, classifier output and final state remain distinct."
+  },
+  {
+    "id": "nizwa-daylight-pareto-dss-2026-protocol",
+    "paper_id": "nizwa-daylight-pareto-dss-2026",
+    "resource_type": "study protocol",
+    "task": "Multi-objective daylight design and performance labelling",
+    "input": "Office geometry, materials and weather",
+    "output": "Pareto alternatives and multi-indicator labels",
+    "scale": "12 design_variables; 30 preliminary_cases; 450 search_individuals; 89 Pareto_solutions",
+    "unit": "design_variables; preliminary_cases; search_individuals; Pareto_solutions",
+    "quantities": [
+      {
+        "unit": "design_variables",
+        "value": 12
+      },
+      {
+        "unit": "preliminary_cases",
+        "value": 30
+      },
+      {
+        "unit": "search_individuals",
+        "value": 450
+      },
+      {
+        "unit": "Pareto_solutions",
+        "value": 89
+      }
+    ],
+    "origin": "Nizwa SRC-TMYx;annualUDI/cDA/GA08:00–18:00 hourly;DGPJune21noonCIEClearSky;workplane0.85m",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "UDI; cDA; DGP; GA; Composite Performance Score",
+    "baseline_protocol": "Multi-objective simulation search; Pareto and CPS selection",
+    "budget": "30 preliminary scenarios;450 search individuals;89 Pareto solutions",
+    "version_date": "Firstpublished2026-12-03; FrontiersinBuiltEnvironment12:1991078",
+    "official_url": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1991078/full",
+    "license_and_access": "ArticleCCBY4.0",
+    "paper_url": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1991078/full",
+    "reported_results": {
+      "DGP_baseline": 0.526,
+      "DGP_selected": 0.359,
+      "UDI_baseline": 76.4,
+      "UDI_selected": 77.48,
+      "cDA_baseline": 78.2,
+      "cDA_selected": 74.1
+    },
+    "protocol_notes": "Twelve variables use 30 preliminary cases, 450 search individuals and 89 Pareto solutions. UDI, cDA and GA use annual08:00–18:00 conditions; DGP uses June 21 noon under CIE Clear Sky. The selected design has DGP0.359, UDI77.48 and cDA74.1, retaining distinct temporal scopes and original scales."
+  },
+  {
+    "id": "human-light-graph-temporal-2026-protocol",
+    "paper_id": "human-light-graph-temporal-2026",
+    "resource_type": "study protocol",
+    "task": "Person–luminaire graphs for illuminance time series",
+    "input": "Person/luminaire state graphs through time",
+    "output": "Sensor-observed lighting response",
+    "scale": "7 collection_days; 1 sampling_interval_seconds; 302400 time_steps; 6 human_nodes; 8 luminaire_nodes",
+    "unit": "collection_days; sampling_interval_seconds; time_steps; human_nodes; luminaire_nodes",
+    "quantities": [
+      {
+        "unit": "collection_days",
+        "value": 7
+      },
+      {
+        "unit": "sampling_interval_seconds",
+        "value": 1
+      },
+      {
+        "unit": "time_steps",
+        "value": 302400
+      },
+      {
+        "unit": "human_nodes",
+        "value": 6
+      },
+      {
+        "unit": "luminaire_nodes",
+        "value": 8
+      }
+    ],
+    "origin": "Single room8m×6m×3m; daily08:00–20:00",
+    "annotation": "",
+    "train_validation_test_split": "Chronological contiguous70/15/15",
+    "generalization_split": "",
+    "leakage_control": "Sequence windows stay inside each split",
+    "metrics": "MAE;MSE;RMSE;R²;target sensor illuminance",
+    "baseline_protocol": "Graph-attention spatiotemporal model; component and baseline comparisons",
+    "budget": "",
+    "version_date": "Published2026-09-25; PLOSOne21(9)e0358774",
+    "official_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0358774",
+    "license_and_access": "ArticleCCBY4.0; data described in article and Supporting Information",
+    "paper_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0358774",
+    "reported_results": "",
+    "protocol_notes": "Seven days from 08:00–20:00 at one-second sampling yield approximately 302400 steps. Chronological 70/15/15 blocks contain their own sequence windows. Each step has fourteen nodes; steps, rooms and people remain distinct units."
+  },
+  {
+    "id": "heritage-reflector-ranking-2026-protocol",
+    "paper_id": "heritage-reflector-ranking-2026",
+    "resource_type": "study protocol",
+    "task": "Annual daylight and glare screening of reversible reflectors",
+    "input": "Six-point shape with fixed room, material and sensor grid",
+    "output": "sDA, mean illuminance and sDG",
+    "scale": "15625 shape_candidates; 7500 annual_simulations; 119 position_screen_candidates",
+    "unit": "shape_candidates; annual_simulations; position_screen_candidates",
+    "quantities": [
+      {
+        "unit": "shape_candidates",
+        "value": 15625
+      },
+      {
+        "unit": "annual_simulations",
+        "value": 7500
+      },
+      {
+        "unit": "position_screen_candidates",
+        "value": 119
+      }
+    ],
+    "origin": "Annual ClimateStudio simulations",
+    "annotation": "Reported sDA300/50% and annual sDG",
+    "train_validation_test_split": "Hold-out evaluation; confirmation includes top-ranked and random previously unsimulated shapes",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "RMSE;MAE;R²;Spearman;Recall@TopK;sDA;sDG",
+    "baseline_protocol": "At an equal simulation budget, compare RMSE-based and TopK-based selection; retain independently simulated confirmation shapes and report selection gains together with annual sDG.",
+    "budget": "",
+    "version_date": "2026-09-09; 2026",
+    "official_url": "https://doi.org/10.1177/17442591261483172",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1177/17442591261483172",
+    "reported_results": {
+      "baseline_lux": 375,
+      "single_lux": 403.6,
+      "pair_lux": 412,
+      "baseline_sDA_percent": 43.1,
+      "single_sDA_percent": 47.3,
+      "pair_sDA_percent": 53.2,
+      "baseline_sDG_percent": 8.6,
+      "single_sDG_percent": 8.0,
+      "pair_sDG_percent": 8.8
+    },
+    "protocol_notes": "An initial screen considers119 XY positions. Single and paired reflectors receive separate evaluation. Baseline375lx and43.1%sDA become412lx and53.2%sDA for the selected pair, with8.8%sDG versus8.6% baseline."
+  },
+  {
+    "id": "mobo-envelope-three-tier-2026-protocol",
+    "paper_id": "mobo-envelope-three-tier-2026",
+    "resource_type": "study protocol",
+    "task": "Envelope search and daylight fidelity verification",
+    "input": "Envelope geometry, material, climate and structural loads",
+    "output": "Thermal, structural, daylight and cost objectives with verified fronts",
+    "scale": "3 climate_cases; 5 random_seeds; 5 CV_folds; 789 verified_Pareto_designs; 200 initial_LHS_points",
+    "unit": "climate_cases; random_seeds; CV_folds; verified_Pareto_designs; initial_LHS_points",
+    "quantities": [
+      {
+        "unit": "climate_cases",
+        "value": 3
+      },
+      {
+        "unit": "random_seeds",
+        "value": 5
+      },
+      {
+        "unit": "CV_folds",
+        "value": 5
+      },
+      {
+        "unit": "verified_Pareto_designs",
+        "value": 789
+      },
+      {
+        "unit": "initial_LHS_points",
+        "value": 200
+      }
+    ],
+    "origin": "Analytical Path A, standards-grade Path B and external-simulator Path C",
+    "annotation": "Independently optimized high-fidelity reference front",
+    "train_validation_test_split": "5-fold CV;five seeds;complete-front Path-C verification",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "R²;Spearman;hypervolume;sDA;ASE1000,250;annual EUI;cost",
+    "baseline_protocol": "Fix reference point, simulator calls and feasibility constraints; compare analytical and physically verified hypervolume, sDA and ASE through fidelity–budget curves.",
+    "budget": "200-point initial LHS;five seeds;matched evaluation budgets",
+    "version_date": "2026-10-01; 2026-12-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115340",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115340",
+    "reported_results": {
+      "reference_hypervolume_retained_percent": 86,
+      "proxy_ASE_rho": [
+        0.69,
+        0.84
+      ],
+      "proxy_sDA_rho": [
+        0.38,
+        0.52
+      ]
+    },
+    "protocol_notes": "Five seeds and five-fold cross-validation are reported. The verified front retains86% of reference hypervolume. Daylight-proxy correlation is0.69–0.84 with ASE and0.38–0.52 with saturated sDA; effective U-value and annual EUI remain separate outputs."
+  },
+  {
+    "id": "kinetic-louver-mcdm-2026-protocol",
+    "paper_id": "kinetic-louver-mcdm-2026",
+    "resource_type": "study protocol",
+    "task": "Multi-objective hourly louver control",
+    "input": "Weather, solar position and louver angle",
+    "output": "rUDI, Ev, hourly energy and control angle",
+    "scale": "3200 daylight_samples; 25740 hourly_energy_simulations; 4 decision_strategies",
+    "unit": "daylight_samples; hourly_energy_simulations; decision_strategies",
+    "quantities": [
+      {
+        "unit": "daylight_samples",
+        "value": 3200
+      },
+      {
+        "unit": "hourly_energy_simulations",
+        "value": 25740
+      },
+      {
+        "unit": "decision_strategies",
+        "value": 4
+      }
+    ],
+    "origin": "Ladybug Tools simulations; LHS daylight sampling",
+    "annotation": "Separate daylight and energy ANNs",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "R²;MAE;rUDI;Ev;sDA;glare control;annual total energy",
+    "baseline_protocol": "Hold predictor and weather fixed while varying decision policy and glare weight; compare action frequency, sDA, glare and total energy, then evaluate a separate measured deployment.",
+    "budget": "",
+    "version_date": "2026-06-26; 2026-06-26",
+    "official_url": "https://solarlits.com/article/jd-2026-00119",
+    "license_and_access": "Article CC BY4.0",
+    "paper_url": "https://solarlits.com/article/jd-2026-00119",
+    "reported_results": {
+      "rUDI_R2": 0.98,
+      "Ev_R2": 0.8,
+      "energy_R2": 0.98,
+      "weighted_energy_reduction_percent": 7.3,
+      "exhaustive_energy_reduction_percent": 4.5
+    },
+    "protocol_notes": "Reported R² is0.98 for rUDI,0.80 for Ev and0.98 for energy. Weighted scoring reduces annual total energy by7.3% against cut-off control, versus4.5% for exhaustive search within the case geometry, orientation and climate."
+  },
+  {
+    "id": "tree-allocation-coupled-constraints-2026-protocol",
+    "paper_id": "tree-allocation-coupled-constraints-2026",
+    "resource_type": "study protocol",
+    "task": "Tree allocation with daylight and green-view constraints",
+    "input": "Building type, orientation, tree count and location",
+    "output": "UTCI/radiation surrogates and UDI/green-view constraints",
+    "scale": "1000 samples_per_allocation; 2 allocation_types; 20 design_parameters; 100 generations; 50 population; 5 clusters",
+    "unit": "samples_per_allocation; allocation_types; design_parameters; generations; population; clusters",
+    "quantities": [
+      {
+        "unit": "samples_per_allocation",
+        "value": 1000
+      },
+      {
+        "unit": "allocation_types",
+        "value": 2
+      },
+      {
+        "unit": "design_parameters",
+        "value": 20
+      },
+      {
+        "unit": "generations",
+        "value": 100
+      },
+      {
+        "unit": "population",
+        "value": 50
+      },
+      {
+        "unit": "clusters",
+        "value": 5
+      }
+    ],
+    "origin": "Rhino/Grasshopper neighborhood simulations",
+    "annotation": "Daylight and view enter as constraints; ANN outputs thermal and radiation quantities",
+    "train_validation_test_split": "70% training;30% testing",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "R²;MAE;UTCI;incident radiation;UDI;green view",
+    "baseline_protocol": "Group tree species and leaf seasons separately; compare feasibility under fixed and adaptive UDI constraints and verify annual daylight and seasonal thermal comfort.",
+    "budget": "100 generations×50 individuals",
+    "version_date": "2026-10-14; 2026-10-14",
+    "official_url": "https://solarlits.com/article/jd-2026-00193",
+    "license_and_access": "Article CC BY4.0",
+    "paper_url": "https://solarlits.com/article/jd-2026-00193",
+    "reported_results": {
+      "grid_min_UTCI_C": 31.15,
+      "random_min_UTCI_C": 31.3,
+      "best_grid_radiation_kWh_m2": 1.33,
+      "selected_UDI_percent_range": [
+        76.3,
+        79.9
+      ]
+    },
+    "protocol_notes": "Training/testing uses70/30 and search uses100 generations of50 individuals. Thermal and radiation scenarios use August15,10:00–15:00; selected designs have76.3–79.9%UDI. ANN targets are UTCI and radiation."
+  },
+  {
+    "id": "embedded-ann-office-dimming-2026-protocol",
+    "paper_id": "embedded-ann-office-dimming-2026",
+    "resource_type": "study protocol",
+    "task": "Embedded daylight-responsive office dimming",
+    "input": "Indoor/outdoor illuminance, occupancy and illuminance requirement",
+    "output": "Dimming fraction with measured illuminance and energy",
+    "scale": "4 field_months; 60 feedback_interval_seconds; 50 training_repeats; 1 control_zones; 500 minimum_illuminance_lux",
+    "unit": "field_months; feedback_interval_seconds; training_repeats; control_zones; minimum_illuminance_lux",
+    "quantities": [
+      {
+        "unit": "field_months",
+        "value": 4
+      },
+      {
+        "unit": "feedback_interval_seconds",
+        "value": 60
+      },
+      {
+        "unit": "training_repeats",
+        "value": 50
+      },
+      {
+        "unit": "control_zones",
+        "value": 1
+      },
+      {
+        "unit": "minimum_illuminance_lux",
+        "value": 500
+      }
+    ],
+    "origin": "Office sensors and lighting-circuit power meter",
+    "annotation": "Field energy and work-plane illuminance; offline ANN fitting",
+    "train_validation_test_split": "Random70/15/15 for ANN;four-month field operation separately",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "R²;lighting electrical energy;minimum-illuminance compliance",
+    "baseline_protocol": "Hold out complete days and seasons; align occupancy periods and compare minimum-illuminance compliance, electrical energy, dimming changes and feedback interval.",
+    "budget": "50 training repeats;60s control interval",
+    "version_date": "2026-06-26; 2026-06-26",
+    "official_url": "https://www.nature.com/articles/s41598-026-58858-4",
+    "license_and_access": "",
+    "paper_url": "https://www.nature.com/articles/s41598-026-58858-4",
+    "reported_results": {
+      "ANN_R2": 0.91,
+      "continuous_savings_percent_range": [
+        7.4,
+        12.5
+      ],
+      "occupancy_driven_savings_percent": 8.5
+    },
+    "protocol_notes": "Four months of field evaluation compare three-step DALI control. Random70/15/15 modelling splits and50 training repeats are recorded separately from field operation. Savings are7.4–12.5% for continuous operation and8.5% for occupancy-driven operation, with luminaires grouped as one zone."
+  },
+  {
+    "id": "egypt-office-bfpo-2026-protocol",
+    "paper_id": "egypt-office-bfpo-2026",
+    "resource_type": "study protocol",
+    "task": "Joint-performance office form design",
+    "input": "L-shaped office geometry, glazing ratios and shading",
+    "output": "Energy and environmental performance objectives",
+    "scale": "50 thermal_zones",
+    "unit": "thermal_zones",
+    "quantities": [
+      {
+        "unit": "thermal_zones",
+        "value": 50
+      }
+    ],
+    "origin": "Parametric Honeybee simulations with Cairo weather",
+    "annotation": "Simulated labels and target-specific regressor selection",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Target-specific regression error;EUI;environmental objectives",
+    "baseline_protocol": "Fix geometric candidates and label budget; compare shared and target-specific models, then verify rankings and daylight–energy trade-offs on independent geometric families.",
+    "budget": "",
+    "version_date": "2026-04-12; 2026-06-25",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114614",
+    "license_and_access": "Article CC BY4.0",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114614",
+    "reported_results": {},
+    "protocol_notes": "Cairo weather and50 Honeybee thermal zones define the case. Models are chosen separately for each performance target, and energy and environmental outputs share a result panel."
+  },
+  {
+    "id": "classroom-pareto-mlp-2026-protocol",
+    "paper_id": "classroom-pareto-mlp-2026",
+    "resource_type": "study protocol",
+    "task": "Classification of daylight–heating Pareto designs",
+    "input": "Eleven classroom design parameters",
+    "output": "Pareto-class labels",
+    "scale": "50 survey_classrooms; 10 survey_campuses; 2500 simulated_designs; 312 positive_designs; 2188 other_designs; 2000 training_designs; 500 test_designs; 11 design_parameters",
+    "unit": "survey_classrooms; survey_campuses; simulated_designs; positive_designs; other_designs; training_designs; test_designs; design_parameters",
+    "quantities": [
+      {
+        "unit": "survey_classrooms",
+        "value": 50
+      },
+      {
+        "unit": "survey_campuses",
+        "value": 10
+      },
+      {
+        "unit": "simulated_designs",
+        "value": 2500
+      },
+      {
+        "unit": "positive_designs",
+        "value": 312
+      },
+      {
+        "unit": "other_designs",
+        "value": 2188
+      },
+      {
+        "unit": "training_designs",
+        "value": 2000
+      },
+      {
+        "unit": "test_designs",
+        "value": 500
+      },
+      {
+        "unit": "design_parameters",
+        "value": 11
+      }
+    ],
+    "origin": "Honeybee/Radiance simulations and NSGA-II search",
+    "annotation": "Pareto-filter labels from the simulation pool",
+    "train_validation_test_split": "80/20=2000/500 designs",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Accuracy;recall;F1;sDA;UDI;DGP;heating energy",
+    "baseline_protocol": "Hold out geometric families and compare Pareto classification, regression-based ranking and random screening; fix label definitions and report positive recall, precision and physically verified selection gains.",
+    "budget": "50 generations×50 population;seed1",
+    "version_date": "2026-04-16; 2026-04-16",
+    "official_url": "https://www.mdpi.com/2075-5309/16/8/1566",
+    "license_and_access": "Article CC BY4.0;data from author simulations",
+    "paper_url": "https://www.mdpi.com/2075-5309/16/8/1566",
+    "reported_results": {
+      "reported_accuracy_recall_F1_lower_bound": 0.95
+    },
+    "protocol_notes": "Training uses2000 designs and testing500. A survey of50 classrooms on10 campuses informs prototype ranges; reference-room measurements validate simulation. Reported classification accuracy, recall and F1 exceed0.95 on simulated alternatives."
+  },
+  {
+    "id": "greenhouse-mall-multiphysics-transfer-2026-protocol",
+    "paper_id": "greenhouse-mall-multiphysics-transfer-2026",
+    "resource_type": "study protocol",
+    "task": "Cross-typology transfer of multi-physics surrogates",
+    "input": "Source multi-physics training data and target mall designs",
+    "output": "Multi-task performance predictions and optimization candidates",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "Simulated transfer from greenhouse to shopping mall",
+    "annotation": "Separate source/target buildings and multi-task labels",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Prediction error;target sample budget;multi-objective performance",
+    "baseline_protocol": "Match target-domain sample counts across scratch training, output-layer tuning and full fine-tuning; add a daylight-only ablation and hold out atrium layouts and climates.",
+    "budget": "",
+    "version_date": "2026-08-01",
+    "official_url": "https://doi.org/10.1016/j.energy.2026.141159",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.energy.2026.141159",
+    "reported_results": {
+      "reported_sample_reduction_percent": 50,
+      "reported_error_reduction_vs_scratch_percent": 24.2
+    },
+    "protocol_notes": "The paper reports similar accuracy with50% fewer samples and24.2% lower error than training from scratch under its source, target and task configuration."
+  },
+  {
+    "id": "three-state-facade-dqn-2026-protocol",
+    "paper_id": "three-state-facade-dqn-2026",
+    "resource_type": "study protocol",
+    "task": "Energy–glare decisions for a three-state façade",
+    "input": "Three-city weather and façade state",
+    "output": "Discrete actions and simulated energy/DGP",
+    "scale": "3 weather_cities; 3 facade_states",
+    "unit": "weather_cities; facade_states",
+    "quantities": [
+      {
+        "unit": "weather_cities",
+        "value": 3
+      },
+      {
+        "unit": "facade_states",
+        "value": 3
+      }
+    ],
+    "origin": "Simplified simulation driven by real weather",
+    "annotation": "Simulated targets; reported hourly energy quantity uses W/m²",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "DGP;reported hourly W/m²;action accuracy",
+    "baseline_protocol": "Fix the physical evaluator and sweep the DGP reward weight across DQN, rules and MPC; hold out complete cities and report actions, violation duration and lighting energy.",
+    "budget": "",
+    "version_date": "2026-09-10; 2026-09-10",
+    "official_url": "https://www.nature.com/articles/s41598-026-67633-4",
+    "license_and_access": "",
+    "paper_url": "https://www.nature.com/articles/s41598-026-67633-4",
+    "reported_results": {},
+    "protocol_notes": "The online publication is an Article in Press. The reported hourly energy quantity retains the paper’s W/m² definition; DGP is a simulated output. Comparisons focus on action space, weather conditions and reward definitions."
+  },
+  {
+    "id": "rolling-window-thermal-light-nnmpc-2026-protocol",
+    "paper_id": "rolling-window-thermal-light-nnmpc-2026",
+    "resource_type": "study protocol",
+    "task": "Joint thermal–lighting predictive control",
+    "input": "Envelope parameters, historical thermal/lighting states and sensor feedback",
+    "output": "Environmental predictions and HVAC/lighting controls",
+    "scale": "5 building_storeys; 8 envelope_variables; 100 optimization_population; 200 optimization_iterations",
+    "unit": "building_storeys; envelope_variables; optimization_population; optimization_iterations",
+    "quantities": [
+      {
+        "unit": "building_storeys",
+        "value": 5
+      },
+      {
+        "unit": "envelope_variables",
+        "value": 8
+      },
+      {
+        "unit": "optimization_population",
+        "value": 100
+      },
+      {
+        "unit": "optimization_iterations",
+        "value": 200
+      }
+    ],
+    "origin": "CSWD Beijing typical year and school case",
+    "annotation": "Separate prediction, optimization and linked-control evaluation",
+    "train_validation_test_split": "Chronological rolling window;preceding observations→next point",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Target-specific prediction error;illuminance compliance;PPD;IGD;HV;energy",
+    "baseline_protocol": "Fix rolling windows and weather information; ablate GA-BP, hybrid search and linked actuation separately. Report target-unit prediction errors, illuminance compliance, thermal comfort and electricity.",
+    "budget": "Population100;iterations200",
+    "version_date": "2026-09-22; 2026-09-22",
+    "official_url": "https://link.springer.com/article/10.1007/s44163-026-02299-5",
+    "license_and_access": "",
+    "paper_url": "https://link.springer.com/article/10.1007/s44163-026-02299-5",
+    "reported_results": {},
+    "protocol_notes": "CSWD typical-year weather and eight envelope variables define a five-storey school case. Each rolling step trains on preceding observations and tests the next point; predictor evaluation and linked-equipment comparisons are organized separately."
+  },
+  {
+    "id": "secondary-school-field-gbr-moo-2026-protocol",
+    "paper_id": "secondary-school-field-gbr-moo-2026",
+    "resource_type": "study protocol",
+    "task": "Field-calibrated school form and daylight multi-objective design",
+    "input": "School form, environment and student sensation votes",
+    "output": "Daylight/thermal/energy objectives and GBR surrogate",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "School field calibration and parametric simulation",
+    "annotation": "Field TSV regression separated from design surrogate",
+    "train_validation_test_split": "Complete-form holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Daylight objectives;thermal comfort;energy;GBR error;SHAP;verified Pareto quality",
+    "baseline_protocol": "Hold out complete school forms and fix site, weather and simulator calls across rule generation, random sampling and surrogate screening. Verify daylight, comfort and energy fronts with physical recalculation.",
+    "budget": "",
+    "version_date": "2026-06-15",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117501",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117501",
+    "reported_results": {
+      "field_TSV_regression_R2": 0.921
+    },
+    "protocol_notes": "Field TSV regression has R²0.921, a different target from the later GBR surrogate. High-performing cases concentrate at 5–6 stories,4–6 rows,3–5 classrooms per row and height/spacing ratios 1.0–1.2 within the reported design space."
+  },
+  {
+    "id": "elevated-station-glazing-coupling-2026-protocol",
+    "paper_id": "elevated-station-glazing-coupling-2026",
+    "resource_type": "study protocol",
+    "task": "Coupled glazing ratio/transmittance design for elevated stations",
+    "input": "Platform form, glazing parameters and field feedback",
+    "output": "UDI and annual SET* comfort objectives",
+    "scale": "551 typology_survey_buildings; 5 field_calibration_stations; 10 architectural_parameters",
+    "unit": "typology_survey_buildings; field_calibration_stations; architectural_parameters",
+    "quantities": [
+      {
+        "unit": "typology_survey_buildings",
+        "value": 551
+      },
+      {
+        "unit": "field_calibration_stations",
+        "value": 5
+      },
+      {
+        "unit": "architectural_parameters",
+        "value": 10
+      }
+    ],
+    "origin": "Typology survey, five Wuhan stations and simulation",
+    "annotation": "Survey buildings, measured stations and simulated designs separated",
+    "train_validation_test_split": "New-station holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "UDI100–2000;SET* comfort;surrogate error;SHAP;Pareto feasibility",
+    "baseline_protocol": "Match platform type, weather and thresholds across independent and coupled parameter sampling. Hold out stations and physically verify UDI, overheating, front feasibility and calibration cost.",
+    "budget": "",
+    "version_date": "2026-10-15",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117928",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117928",
+    "reported_results": {
+      "calibrated_SET_comfort_C_range": [
+        17.56,
+        30.25
+      ]
+    },
+    "protocol_notes": "The 551-building survey and five field-calibration stations are distinct units. Calibrated SET* comfort spans 17.56–30.25°C. Glazing-ratio/transmittance compensation is reported separately for side and island platforms."
+  },
+  {
+    "id": "urban-form-facade-df-shap-2026-protocol",
+    "paper_id": "urban-form-facade-df-shap-2026",
+    "resource_type": "study protocol",
+    "task": "Joint urban-form and facade effects on daylight factor",
+    "input": "Block form, shading and surface parameters",
+    "output": "DF, EUI and UTCI",
+    "scale": "16 retained_variables; 11 urban_form_variables; 5 facade_variables",
+    "unit": "retained_variables; urban_form_variables; facade_variables",
+    "quantities": [
+      {
+        "unit": "retained_variables",
+        "value": 16
+      },
+      {
+        "unit": "urban_form_variables",
+        "value": 11
+      },
+      {
+        "unit": "facade_variables",
+        "value": 5
+      }
+    ],
+    "origin": "LHS physical-performance simulations",
+    "annotation": "Multi-target modeling and SHAP interpretation",
+    "train_validation_test_split": "Block/facade-family holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "DF prediction error;EUI;UTCI;SHAP;parameter interactions",
+    "baseline_protocol": "Hold out block morphologies and shading families under fixed simulation budgets. Compare separate and joint-input models, then resimulate SHAP-suggested combinations for DF errors and multi-objective trade-offs.",
+    "budget": "",
+    "version_date": "2026-10",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115010",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115010",
+    "reported_results": {},
+    "protocol_notes": "Sixteen retained variables comprise 11 urban-form and 5 facade features. DF, energy and outdoor thermal targets retain distinct definitions, with obstruction and shading jointly specifying conditions."
+  },
+  {
+    "id": "rural-hospital-visual-classification-2026-protocol",
+    "paper_id": "rural-hospital-visual-classification-2026",
+    "resource_type": "study protocol",
+    "task": "Visual-comfort classification in naturally ventilated hospitals",
+    "input": "Environmental/architectural variables and occupant feedback",
+    "output": "Visual and thermal comfort classes",
+    "scale": "529 field_feedback_records; 31 reported_variables; 6 model_families",
+    "unit": "field_feedback_records; reported_variables; model_families",
+    "quantities": [
+      {
+        "unit": "field_feedback_records",
+        "value": 529
+      },
+      {
+        "unit": "reported_variables",
+        "value": 31
+      },
+      {
+        "unit": "model_families",
+        "value": 6
+      }
+    ],
+    "origin": "Naturally ventilated rural-hospital field survey",
+    "annotation": "Visual and thermal labels evaluated separately",
+    "train_validation_test_split": "Grouped holdouts and nested selection proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Accuracy;F1;confusion matrix;MSE;RMSE;SHAP",
+    "baseline_protocol": "Hold out people, survey periods and spaces with nested RFECV/tuning. Compare illuminance-only, spatial and multi-domain inputs using class recall, Macro-F1, calibration and sensor budgets.",
+    "budget": "",
+    "version_date": "2026-06-25",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114663",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114663",
+    "reported_results": {
+      "visual_LightGBM_accuracy_percent": 81,
+      "thermal_RF_accuracy_percent": 62
+    },
+    "protocol_notes": "The study reports 529 field responses and 31 environmental/architectural variables. LightGBM visual accuracy is 81%, while RF thermal accuracy is 62%; each target retains its own labels and outcome."
+  },
+  {
+    "id": "daylight-graph-representation-operators-2026-protocol",
+    "paper_id": "daylight-graph-representation-operators-2026",
+    "resource_type": "study protocol",
+    "task": "Controlled comparison of daylight graph representations and operators",
+    "input": "Room, window and sensor relation graphs",
+    "output": "Sensor-point daylight factor",
+    "scale": "2 graph_formulations; 5 message_passing_operators",
+    "unit": "graph_formulations; message_passing_operators",
+    "quantities": [
+      {
+        "unit": "graph_formulations",
+        "value": 2
+      },
+      {
+        "unit": "message_passing_operators",
+        "value": 5
+      }
+    ],
+    "origin": "Single-window-room daylight surrogate",
+    "annotation": "Homogeneous grids and heterogeneous window/sensor graphs",
+    "train_validation_test_split": "Rotation and uniform-scale transformations;room holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "DF error;operator variance;feature ablation;rotation/scale response",
+    "baseline_protocol": "Fix training rooms, DF targets and tuning trials while crossing graph semantics, relation features and operators. Hold out rooms/transforms and report error, variance, sampling density and compute.",
+    "budget": "Independent hyperparameter optimization for each formulation/operator",
+    "version_date": "2026",
+    "official_url": "https://research.tudelft.nl/en/publications/graph-representation-and-operator-sensitivity-in-gnn-based-daylig/",
+    "license_and_access": "",
+    "paper_url": "https://research.tudelft.nl/en/publications/graph-representation-and-operator-sensitivity-in-gnn-based-daylig/",
+    "reported_results": {},
+    "protocol_notes": "The conference runs September 7–11,2026; the paper spans 381–388. Heterogeneous graphs show more consistent operator behavior in original and rotated settings, with scaling a substantial test dimension for both representations."
+  },
+  {
+    "id": "dynamic-glare-eeg-window-classification-2026-protocol",
+    "paper_id": "dynamic-glare-eeg-window-classification-2026",
+    "resource_type": "study protocol",
+    "task": "EEG discomfort windows and shading behavior under dynamic glare",
+    "input": "Replayed glare sequences, EEG and intolerance behavior",
+    "output": "Pre-behavior window classification and stimulus/behavior relations",
+    "scale": "10 participants; 14 stimulus_profiles; 1896 recorded_minutes; 2 collection_batches",
+    "unit": "participants; stimulus_profiles; recorded_minutes; collection_batches",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 10
+      },
+      {
+        "unit": "stimulus_profiles",
+        "value": 14
+      },
+      {
+        "unit": "recorded_minutes",
+        "value": 1896
+      },
+      {
+        "unit": "collection_batches",
+        "value": 2
+      }
+    ],
+    "origin": "Simulation-derived stimulus clustering and cabin replay",
+    "annotation": "EEG windows, stimuli and participants separated",
+    "train_validation_test_split": "Cross-stimulus/occupant evaluation reported;complete-session holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "AUC;accuracy;EEG features;stimulus intensity/duration/rate;lead time;false alarms",
+    "baseline_protocol": "Hold out complete participants, stimuli and sessions across optical temporal features, EEG and joint models. Evaluate calibration, lead time, false alarms and shading outcomes along the behavioral timeline.",
+    "budget": "",
+    "version_date": "2026-11-15",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.118222",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.118222",
+    "reported_results": {
+      "MLP_AUC": 0.84,
+      "MLP_accuracy": 0.81
+    },
+    "protocol_notes": "Ten participants across two collection batches contribute 1896 recorded minutes. MLP reports AUC0.84 and accuracy 0.81. Intensity, duration and change rate describe stimuli; recording duration and independent people remain distinct units."
+  },
+  {
+    "id": "dual-aspect-classroom-vr-daylight-2026-protocol",
+    "paper_id": "dual-aspect-classroom-vr-daylight-2026",
+    "resource_type": "study protocol",
+    "task": "VR perception and annual daylight for dual-aspect fenestration",
+    "input": "Dual-aspect windows, views and VR scenes",
+    "output": "Satisfaction, cognition, visual behavior and annual daylight",
+    "scale": "40 presence_questionnaire_participants",
+    "unit": "presence_questionnaire_participants",
+    "quantities": [
+      {
+        "unit": "presence_questionnaire_participants",
+        "value": 40
+      }
+    ],
+    "origin": "Field classroom, VR and climate-based daylight simulation",
+    "annotation": "Presence validation, main experiment and annual simulation separated",
+    "train_validation_test_split": "VR verification and main experiment;physical-room comparison proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "IPQ;subjective satisfaction;cognitive tasks;gaze;DA;UDI",
+    "baseline_protocol": "Fix display calibration, views and tasks while crossing both window facades and views. Report presence, satisfaction, gaze and annual UDI/DA, then compare luminance/glare responses in full-scale rooms.",
+    "budget": "",
+    "version_date": "2026-05",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117249",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117249",
+    "reported_results": {},
+    "protocol_notes": "The presence questionnaire reports 40 participants. VR display experience and annual physical daylight are measured separately; north/south windows are distinct interacting design variables."
+  },
+  {
+    "id": "sun-fov-thermal-glare-crossmodal-2026-protocol",
+    "paper_id": "sun-fov-thermal-glare-crossmodal-2026",
+    "resource_type": "study protocol",
+    "task": "Cross-domain evaluation with the real sun in view",
+    "input": "Sun in view, filters and thermal environment",
+    "output": "Glare, thermal/overall comfort and physiological responses",
+    "scale": "2 glare_levels; 2 thermal_levels; 4 factorial_conditions",
+    "unit": "glare_levels; thermal_levels; factorial_conditions",
+    "quantities": [
+      {
+        "unit": "glare_levels",
+        "value": 2
+      },
+      {
+        "unit": "thermal_levels",
+        "value": 2
+      },
+      {
+        "unit": "factorial_conditions",
+        "value": 4
+      }
+    ],
+    "origin": "LOBSTER participant experiments under real sunlight",
+    "annotation": "Low/high DGP targets and domain-specific questionnaires",
+    "train_validation_test_split": "2×2 factorial design;participant-level models",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "DGP;visual ratings;thermal ratings;overall comfort;physiology;mixed effects",
+    "baseline_protocol": "Fix solar incidence, gaze and filter spectra while crossing light/thermal conditions and order. Model participants explicitly and compare added DGP, thermal and interaction information for overall comfort, retaining field of view and radiant exposure.",
+    "budget": "",
+    "version_date": "2026-08-13; 2026-11",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.118099",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.118099",
+    "reported_results": {
+      "low_glare_DGP_upper": 0.35,
+      "high_glare_DGP_approx_range": [
+        0.4,
+        0.45
+      ],
+      "viewpoint_distance_from_window_side_m": 1.5
+    },
+    "protocol_notes": "The 2×2 design targets low DGP<0.35 and high DGP around 0.40–0.45, with the viewpoint 1.5 m from the window side. Optical targets, thermal states and overall comfort stay distinct. First online is 2026-08-13; the issue is November."
+  },
+  {
+    "id": "sapporo-eye-level-circadian-exposure-2026-protocol",
+    "paper_id": "sapporo-eye-level-circadian-exposure-2026",
+    "resource_type": "study protocol",
+    "task": "Eye-level m-EDI exposure by time, space and view direction",
+    "input": "Geometry, gaze, weather and time",
+    "output": "Eye-level m-EDI, compliant area and exposure probability",
+    "scale": "1 modeled_room_typologies",
+    "unit": "modeled_room_typologies",
+    "quantities": [
+      {
+        "unit": "modeled_room_typologies",
+        "value": 1
+      }
+    ],
+    "origin": "ALFA simulation of one Sapporo room",
+    "annotation": "Physical spectral-exposure metric and threshold",
+    "train_validation_test_split": "Scenario simulation;field calibration proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "m-EDI;area≥250lx;exposure probability;time/season/weather interactions",
+    "baseline_protocol": "Fix spectra, eye height and weather across workplane averages, fixed views and activity-weighted eye exposure. Evaluate spatial coverage, duration and compliance probability with field calibration.",
+    "budget": "",
+    "version_date": "2026-10-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115046",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115046",
+    "reported_results": {
+      "melanopic_EDI_threshold_lx": 250
+    },
+    "protocol_notes": "The threshold is m-EDI≥250 lx. Compliant area and exposure-condition probability are separate quantities; gaze, depth and winter overcast weather define spectral-exposure conditions."
+  },
+  {
+    "id": "equal-transmission-spectral-shape-2026-protocol",
+    "paper_id": "equal-transmission-spectral-shape-2026",
+    "resource_type": "study protocol",
+    "task": "Spectral-shape comparison at fixed average transmittance",
+    "input": "Eight window spectra and year-long daylight spectra",
+    "output": "Color, rendering, color difference and M/P",
+    "scale": "8 representative_glazing_spectra; 360 spectral_wavelength_min_nm; 830 spectral_wavelength_max_nm",
+    "unit": "representative_glazing_spectra; spectral_wavelength_min_nm; spectral_wavelength_max_nm",
+    "quantities": [
+      {
+        "unit": "representative_glazing_spectra",
+        "value": 8
+      },
+      {
+        "unit": "spectral_wavelength_min_nm",
+        "value": 360
+      },
+      {
+        "unit": "spectral_wavelength_max_nm",
+        "value": 830
+      }
+    ],
+    "origin": "Year-long measured Beijing daylight spectra",
+    "annotation": "Matched spectral-average visible transmittance",
+    "train_validation_test_split": "Matched-spectrum controlled comparison",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "M/P;CCT;color rendering;window-induced color difference;spectral-average transmittance",
+    "baseline_protocol": "Under shared incident spectra, constrain spectral-average, photopic-weighted and energy transmittance separately to compare spectral-shape effects. Add spatial transport and report eye-level m-EDI, color differences and annual daylight.",
+    "budget": "",
+    "version_date": "2026-07-15",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114708",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114708",
+    "reported_results": {},
+    "protocol_notes": "Samples are representative spectra and time-varying incident spectra. Color fidelity, color difference and M/P ratio are distinct outcomes; spectral averages and standard-weighted transmittance have separate definitions."
+  },
+  {
+    "id": "melanopic-pupil-spd-calibration-2026-protocol",
+    "paper_id": "melanopic-pupil-spd-calibration-2026",
+    "resource_type": "study protocol",
+    "task": "Calibration of spectra, mel-EDI and pupil response",
+    "input": "Controlled LED spectra, luminance and CCT",
+    "output": "Relative pupil diameter, brightness judgment and EEG",
+    "scale": "20 participants; 11 LED_channels",
+    "unit": "participants; LED_channels",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 20
+      },
+      {
+        "unit": "LED_channels",
+        "value": 11
+      }
+    ],
+    "origin": "Controlled optical-laboratory source",
+    "annotation": "Matched luminance and fixed-mel-EDI conditions",
+    "train_validation_test_split": "Controlled spectral comparison;person/exposure holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "mel-EDI;relative pupil diameter;brightness ratings;EEG arousal",
+    "baseline_protocol": "Fix visual field, luminance and exposure history while crossing SPD, CCT and mel-EDI. Hold out people/exposures across spectral, pupil and subjective models, then obtain paired daylight measurements.",
+    "budget": "",
+    "version_date": "2026-05",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114469",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114469",
+    "reported_results": {},
+    "protocol_notes": "Twenty healthy participants and an 11-channel LED system provide relative pupil diameter, brightness judgments and brain-arousal measures as separate responses, linking spectral exposure with physiological evaluation."
+  },
+  {
+    "id": "classroom-dynamic-daylight-task-time-2026-protocol",
+    "paper_id": "classroom-dynamic-daylight-task-time-2026",
+    "resource_type": "study protocol",
+    "task": "Multimodal evaluation of dynamic daylight, task and time",
+    "input": "Dynamic daylight, curtain aperture, time and task",
+    "output": "Behavioral, subjective, ECG and fNIRS responses",
+    "scale": "44 participants; 3 aperture_conditions; 3 times_of_day; 2 cognitive_tasks",
+    "unit": "participants; aperture_conditions; times_of_day; cognitive_tasks",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 44
+      },
+      {
+        "unit": "aperture_conditions",
+        "value": 3
+      },
+      {
+        "unit": "times_of_day",
+        "value": 3
+      },
+      {
+        "unit": "cognitive_tasks",
+        "value": 2
+      }
+    ],
+    "origin": "Repeated measurements in a real university classroom",
+    "annotation": "Task and time as model factors",
+    "train_validation_test_split": "Within-subject repeated measures;TOD fixed effect",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "SART;Stroop;illuminance CV;screen/background ratio;ECG;fNIRS;mixed effects",
+    "baseline_protocol": "Fix or counterbalance task order and hold out participants/days. Compare mean illuminance, variability, spectra and screen contrast, separating behavioral, subjective and physiological outcomes with exposure duration.",
+    "budget": "",
+    "version_date": "2026-11-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115154",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115154",
+    "reported_results": {},
+    "protocol_notes": "Forty-four participants perform attention and cognitive-control tasks. Behavioral variation chiefly follows task/time, while aperture/time interactions also appear in cortical signals. Illuminance CV and screen/background ratio provide continuous light descriptors."
+  },
+  {
+    "id": "curved-fins-graded-penalty-2026-protocol",
+    "paper_id": "curved-fins-graded-penalty-2026",
+    "resource_type": "study protocol",
+    "task": "Curved-fin form finding with graded constraints",
+    "input": "Five control-point depths, fin count and Tehran weather",
+    "output": "Curved-fin form finding with graded constraints",
+    "scale": "5 profile_control_points; 30 population; 60 generations",
+    "unit": "profile_control_points; population; generations",
+    "quantities": [
+      {
+        "unit": "profile_control_points",
+        "value": 5
+      },
+      {
+        "unit": "population",
+        "value": 30
+      },
+      {
+        "unit": "generations",
+        "value": 60
+      }
+    ],
+    "origin": "Original computational scenarios and study-specific field references",
+    "annotation": "Thirty individuals over sixty generations produce about 1800 design evaluations. Control-point depths span 0.10–0.80m within one Tehran office and annual Radiance weather.",
+    "train_validation_test_split": "Study-specific scenarios; proposed comparisons retain complete geometry, weather and view identities",
+    "generalization_split": "Proposed complete-geometry, weather, view or luminaire holdouts, according to the comparison design",
+    "leakage_control": "Proposed calibration and parameter selection within the fitting scenes; retained test identities stay separate",
+    "metrics": "UDI100–3000;sDA;ASE;feasible fraction;simulator calls",
+    "baseline_protocol": "Match control points, simulator calls and population budgets across uniform penalties, graded penalties and feasibility-first ranking. Measure calls to feasibility, feasible fraction and resimulated fronts.",
+    "budget": "Study-specific design/simulation counts retained in quantities; proposed comparisons match simulator calls and sensing budgets",
+    "version_date": "2026-10-25; 2026-10-25",
+    "official_url": "https://solarlits.com/article/jd-2026-00212",
+    "license_and_access": "Article CC BY 4.0; software and dataset permissions are separate",
+    "paper_url": "https://solarlits.com/article/jd-2026-00212",
+    "reported_results": {
+      "control_depth_m": [
+        0.1,
+        0.8
+      ]
+    },
+    "protocol_notes": "Thirty individuals over sixty generations produce about 1800 design evaluations. Control-point depths span 0.10–0.80m within one Tehran office and annual Radiance weather."
+  },
+  {
+    "id": "analytical-window-screening-2026-protocol",
+    "paper_id": "analytical-window-screening-2026",
+    "resource_type": "study protocol",
+    "task": "Window search through analytical screening and high-fidelity evaluation",
+    "input": "Discrete rectangular-window coordinates, room geometry, materials and sky",
+    "output": "Window search through analytical screening and high-fidelity evaluation",
+    "scale": "48905 viable_window_configurations; 295 Radiance_shortlist_states; 3 field_reference_points",
+    "unit": "viable_window_configurations; Radiance_shortlist_states; field_reference_points",
+    "quantities": [
+      {
+        "unit": "viable_window_configurations",
+        "value": 48905
+      },
+      {
+        "unit": "Radiance_shortlist_states",
+        "value": 295
+      },
+      {
+        "unit": "field_reference_points",
+        "value": 3
+      }
+    ],
+    "origin": "Original computational scenarios and study-specific field references",
+    "annotation": "A 0.20m discretization defines 48905 viable rectangles. Global MAPE against three field points is 10.24%; DF and contrast results describe one classroom under overcast conditions.",
+    "train_validation_test_split": "Study-specific scenarios; proposed comparisons retain complete geometry, weather and view identities",
+    "generalization_split": "Proposed complete-geometry, weather, view or luminaire holdouts, according to the comparison design",
+    "leakage_control": "Proposed calibration and parameter selection within the fitting scenes; retained test identities stay separate",
+    "metrics": "Sky Factor;TAD;DF;contrast ratio;field MAPE;shortlist recall",
+    "baseline_protocol": "At matched high-fidelity budgets, compare analytical screening, random screening and learned surrogates. Vary shortlist fractions, reflectance and skies; report optimum recall, DF and spatial contrast.",
+    "budget": "Study-specific design/simulation counts retained in quantities; proposed comparisons match simulator calls and sensing budgets",
+    "version_date": "2026-10-25; 2026-10-25",
+    "official_url": "https://solarlits.com/article/jd-2026-00213",
+    "license_and_access": "Article CC BY 4.0; software and dataset permissions are separate",
+    "paper_url": "https://solarlits.com/article/jd-2026-00213",
+    "reported_results": {
+      "discretization_m": 0.2,
+      "field_MAPE_percent": 10.24
+    },
+    "protocol_notes": "A 0.20m discretization defines 48905 viable rectangles. Global MAPE against three field points is 10.24%; DF and contrast results describe one classroom under overcast conditions."
+  },
+  {
+    "id": "tropical-library-lightwell-placement-2026-protocol",
+    "paper_id": "tropical-library-lightwell-placement-2026",
+    "resource_type": "study protocol",
+    "task": "Joint lightwell placement and high-window/light-shelf design",
+    "input": "Lightwell position, high windows, shelves and library model",
+    "output": "Joint lightwell placement and high-window/light-shelf design",
+    "scale": "1 case_buildings",
+    "unit": "case_buildings",
+    "quantities": [
+      {
+        "unit": "case_buildings",
+        "value": 1
+      }
+    ],
+    "origin": "Original computational scenarios and study-specific field references",
+    "annotation": "A 45° lightwell is preferred among tested placements. Subsequent facade changes raise sDA300/50% from 49.12% to 58.03% and change EUI from 81.63 to 63.92kWh/(m²·y). ASE and glare retain separate outputs.",
+    "train_validation_test_split": "Study-specific scenarios; proposed comparisons retain complete geometry, weather and view identities",
+    "generalization_split": "Proposed complete-geometry, weather, view or luminaire holdouts, according to the comparison design",
+    "leakage_control": "Proposed calibration and parameter selection within the fitting scenes; retained test identities stay separate",
+    "metrics": "sDA300/50%;ASE1000,250h;glare;EUI;spatial coverage",
+    "baseline_protocol": "Cross lightwell placement and facade combinations under fixed building, weather and sensor grids. Compare sequential and joint optimization, reporting deep-zone/window-zone daylight, ASE, view-specific glare and energy.",
+    "budget": "Study-specific design/simulation counts retained in quantities; proposed comparisons match simulator calls and sensing budgets",
+    "version_date": "2026-10-05; 2026-10-05",
+    "official_url": "https://solarlits.com/article/jd-2026-00191",
+    "license_and_access": "Article CC BY 4.0; software and dataset permissions are separate",
+    "paper_url": "https://solarlits.com/article/jd-2026-00191",
+    "reported_results": {
+      "sDA_percent_before_after": [
+        49.12,
+        58.03
+      ],
+      "EUI_kWh_m2_year_before_after": [
+        81.63,
+        63.92
+      ]
+    },
+    "protocol_notes": "A 45° lightwell is preferred among tested placements. Subsequent facade changes raise sDA300/50% from 49.12% to 58.03% and change EUI from 81.63 to 63.92kWh/(m²·y). ASE and glare retain separate outputs."
+  },
+  {
+    "id": "kathmandu-shading-pareto-feasibility-2026-protocol",
+    "paper_id": "kathmandu-shading-pareto-feasibility-2026",
+    "resource_type": "study protocol",
+    "task": "Shading feasibility under present and future climates",
+    "input": "Louver count, depth, angle and present/future weather",
+    "output": "Shading feasibility under present and future climates",
+    "scale": "210 simulated_designs; 33 nondominated_designs; 16 daylight_feasible_designs; 3 feasible_ASE_zero_designs",
+    "unit": "simulated_designs; nondominated_designs; daylight_feasible_designs; feasible_ASE_zero_designs",
+    "quantities": [
+      {
+        "unit": "simulated_designs",
+        "value": 210
+      },
+      {
+        "unit": "nondominated_designs",
+        "value": 33
+      },
+      {
+        "unit": "daylight_feasible_designs",
+        "value": 16
+      },
+      {
+        "unit": "feasible_ASE_zero_designs",
+        "value": 3
+      }
+    ],
+    "origin": "Original computational scenarios and study-specific field references",
+    "annotation": "The 210 simulated designs yield 33 nondominated cases; sDA≥50% retains sixteen, three with ASE=0. ASE records annual direct-sun exposure area; view-specific glare receives its own evaluation.",
+    "train_validation_test_split": "Study-specific scenarios; proposed comparisons retain complete geometry, weather and view identities",
+    "generalization_split": "Proposed complete-geometry, weather, view or luminaire holdouts, according to the comparison design",
+    "leakage_control": "Proposed calibration and parameter selection within the fitting scenes; retained test identities stay separate",
+    "metrics": "sDA;ASE;EUI;Pareto membership;feasibility;climate regret",
+    "baseline_protocol": "Keep the design library and daylight constraint fixed across current, 2050 and 2080 weather. Recompute front membership, feasibility and selection regret, with view-dependent DGP added.",
+    "budget": "Study-specific design/simulation counts retained in quantities; proposed comparisons match simulator calls and sensing budgets",
+    "version_date": "2026-06-10; 2026-06-10",
+    "official_url": "https://solarlits.com/article/jd-2026-00117",
+    "license_and_access": "Article CC BY 4.0; software and dataset permissions are separate",
+    "paper_url": "https://solarlits.com/article/jd-2026-00117",
+    "reported_results": {
+      "minimum_sDA_percent": 50
+    },
+    "protocol_notes": "The 210 simulated designs yield 33 nondominated cases; sDA≥50% retains sixteen, three with ASE=0. ASE records annual direct-sun exposure area; view-specific glare receives its own evaluation."
+  },
+  {
+    "id": "fixed-wwr-window-forms-topsis-2026-protocol",
+    "paper_id": "fixed-wwr-window-forms-topsis-2026",
+    "resource_type": "study protocol",
+    "task": "Window-form and view evaluation at fixed glazing ratio",
+    "input": "Ten fixed-WWR window forms, transmittance and south-facing classroom",
+    "output": "Window-form and view evaluation at fixed glazing ratio",
+    "scale": "10 window_configurations",
+    "unit": "window_configurations",
+    "quantities": [
+      {
+        "unit": "window_configurations",
+        "value": 10
+      }
+    ],
+    "origin": "Original computational scenarios and study-specific field references",
+    "annotation": "The three-horizontal-strip M7 case has ASE23.96% and UDI84.16%, describing its tested trade-off. Threshold compliance and composite rank are reported separately.",
+    "train_validation_test_split": "Study-specific scenarios; proposed comparisons retain complete geometry, weather and view identities",
+    "generalization_split": "Proposed complete-geometry, weather, view or luminaire holdouts, according to the comparison design",
+    "leakage_control": "Proposed calibration and parameter selection within the fitting scenes; retained test identities stay separate",
+    "metrics": "sDA;ASE;UDI;lighting energy;quality of view;TOPSIS sensitivity",
+    "baseline_protocol": "Fix glazing area, transmittance and sky while crossing aperture height, subdivision and viewpoint. Sweep TOPSIS weights and retain raw metrics plus the compliant set.",
+    "budget": "Study-specific design/simulation counts retained in quantities; proposed comparisons match simulator calls and sensing budgets",
+    "version_date": "2026-09-10; 2026-09-10",
+    "official_url": "https://solarlits.com/article/jd-2026-00187",
+    "license_and_access": "Article CC BY 4.0; software and dataset permissions are separate",
+    "paper_url": "https://solarlits.com/article/jd-2026-00187",
+    "reported_results": {
+      "M7_ASE_percent": 23.96,
+      "M7_UDI_percent": 84.16
+    },
+    "protocol_notes": "The three-horizontal-strip M7 case has ASE23.96% and UDI84.16%, describing its tested trade-off. Threshold compliance and composite rank are reported separately."
+  },
+  {
+    "id": "wwr-fixed-shading-thresholds-2026-protocol",
+    "paper_id": "wwr-fixed-shading-thresholds-2026",
+    "resource_type": "study protocol",
+    "task": "Performance boundaries of WWR and fixed shading",
+    "input": "WWR, six shading families and reference-office operating conditions",
+    "output": "Performance boundaries of WWR and fixed shading",
+    "scale": "3 WWR_scenarios; 6 fixed_shading_families",
+    "unit": "WWR_scenarios; fixed_shading_families",
+    "quantities": [
+      {
+        "unit": "WWR_scenarios",
+        "value": 3
+      },
+      {
+        "unit": "fixed_shading_families",
+        "value": 6
+      }
+    ],
+    "origin": "Original computational scenarios and study-specific field references",
+    "annotation": "WWRs are 30/50/70%. At 50%, louvers with 20cm depth/spacing give sDA62%, ASE8.04%, EUI39kWh/(m²·y) and TCH1808h in the reference model.",
+    "train_validation_test_split": "Study-specific scenarios; proposed comparisons retain complete geometry, weather and view identities",
+    "generalization_split": "Proposed complete-geometry, weather, view or luminaire holdouts, according to the comparison design",
+    "leakage_control": "Proposed calibration and parameter selection within the fitting scenes; retained test identities stay separate",
+    "metrics": "sDA;UDI;ASE;EUI;thermal comfort hours;feasibility",
+    "baseline_protocol": "Hold out orientations, WWRs and city weather across shading-family selection and continuous geometry optimization. Fix occupancy, HVAC and thresholds; evaluate feasibility and worst-case performance.",
+    "budget": "Study-specific design/simulation counts retained in quantities; proposed comparisons match simulator calls and sensing budgets",
+    "version_date": "2026-09-20; 2026-09-20",
+    "official_url": "https://solarlits.com/article/jd-2026-00188",
+    "license_and_access": "Article CC BY 4.0; software and dataset permissions are separate",
+    "paper_url": "https://solarlits.com/article/jd-2026-00188",
+    "reported_results": {
+      "tested_WWR_percent": [
+        30,
+        50,
+        70
+      ],
+      "selected_sDA_percent": 62,
+      "selected_ASE_percent": 8.04,
+      "selected_EUI_kWh_m2_year": 39,
+      "selected_TCH_h": 1808
+    },
+    "protocol_notes": "WWRs are 30/50/70%. At 50%, louvers with 20cm depth/spacing give sDA62%, ASE8.04%, EUI39kWh/(m²·y) and TCH1808h in the reference model."
+  },
+  {
+    "id": "drawing-hall-retrofit-decision-protocol-2026-protocol",
+    "paper_id": "drawing-hall-retrofit-decision-protocol-2026",
+    "resource_type": "study protocol",
+    "task": "Metric and ranking protocol for glazing/overhang retrofits",
+    "input": "Three glazings × three overhangs, common weather and temperature references",
+    "output": "Metric and ranking protocol for glazing/overhang retrofits",
+    "scale": "3 glazing_families; 3 overhang_depths; 9 facade_cases; 6 independent_monitoring_days; 42 temperature_pairs; 45 weight_combinations",
+    "unit": "glazing_families; overhang_depths; facade_cases; independent_monitoring_days; temperature_pairs; weight_combinations",
+    "quantities": [
+      {
+        "unit": "glazing_families",
+        "value": 3
+      },
+      {
+        "unit": "overhang_depths",
+        "value": 3
+      },
+      {
+        "unit": "facade_cases",
+        "value": 9
+      },
+      {
+        "unit": "independent_monitoring_days",
+        "value": 6
+      },
+      {
+        "unit": "temperature_pairs",
+        "value": 42
+      },
+      {
+        "unit": "weight_combinations",
+        "value": 45
+      }
+    ],
+    "origin": "Original computational scenarios and study-specific field references",
+    "annotation": "Six independent monitoring days yield 42 temperature pairs, with MAE2.31°C and RMSE2.61°C. Field records concern temperature. C9 ranks first across 45 weight combinations; all nine cases have ASE exposure above 10%.",
+    "train_validation_test_split": "Study-specific scenarios; proposed comparisons retain complete geometry, weather and view identities",
+    "generalization_split": "Proposed complete-geometry, weather, view or luminaire holdouts, according to the comparison design",
+    "leakage_control": "Proposed calibration and parameter selection within the fitting scenes; retained test identities stay separate",
+    "metrics": "sDA;ASE exposed area;UDI;cooling load;PMV;MAE;RMSE;rank stability",
+    "baseline_protocol": "Apply threshold feasibility before ranking, then compare weighting and Pareto selection within feasible sets. Separately evaluate field daylight error, temperature error, relative cooling load and ranking stability.",
+    "budget": "Study-specific design/simulation counts retained in quantities; proposed comparisons match simulator calls and sensing budgets",
+    "version_date": "2026-11-26; 2026-11-26",
+    "official_url": "https://solarlits.com/article/jd-2026-00058",
+    "license_and_access": "Article CC BY 4.0; software and dataset permissions are separate",
+    "paper_url": "https://solarlits.com/article/jd-2026-00058",
+    "reported_results": {
+      "temperature_MAE_C": 2.31,
+      "temperature_RMSE_C": 2.61
+    },
+    "protocol_notes": "Six independent monitoring days yield 42 temperature pairs, with MAE2.31°C and RMSE2.61°C. Field records concern temperature. C9 ranks first across 45 weight combinations; all nine cases have ASE exposure above 10%."
+  },
+  {
+    "id": "bioinspired-rule-based-membrane-shading-2026-protocol",
+    "paper_id": "bioinspired-rule-based-membrane-shading-2026",
+    "resource_type": "study protocol",
+    "task": "Rule-responsive biomimetic membrane shading and view evaluation",
+    "input": "Local solar exposure, membrane aperture and three viewing scenarios",
+    "output": "Rule-responsive biomimetic membrane shading and view evaluation",
+    "scale": "3 view_scenarios; 2 solstice_dates; 3 times_per_date; 18 paired_conditions; 17 conditions_with_DGP_decrease; 7 shaded_disturbing_or_intolerable_conditions",
+    "unit": "view_scenarios; solstice_dates; times_per_date; paired_conditions; conditions_with_DGP_decrease; shaded_disturbing_or_intolerable_conditions",
+    "quantities": [
+      {
+        "unit": "view_scenarios",
+        "value": 3
+      },
+      {
+        "unit": "solstice_dates",
+        "value": 2
+      },
+      {
+        "unit": "times_per_date",
+        "value": 3
+      },
+      {
+        "unit": "paired_conditions",
+        "value": 18
+      },
+      {
+        "unit": "conditions_with_DGP_decrease",
+        "value": 17
+      },
+      {
+        "unit": "shaded_disturbing_or_intolerable_conditions",
+        "value": 7
+      }
+    ],
+    "origin": "Original computational scenarios and study-specific field references",
+    "annotation": "Three view scenarios, two solstices and three times define eighteen paired conditions. DGP decreases in seventeen, with mean relative reduction 12.2%; seven shaded conditions retain disturbing/intolerable classes.",
+    "train_validation_test_split": "Study-specific scenarios; proposed comparisons retain complete geometry, weather and view identities",
+    "generalization_split": "Proposed complete-geometry, weather, view or luminaire holdouts, according to the comparison design",
+    "leakage_control": "Proposed calibration and parameter selection within the fitting scenes; retained test identities stay separate",
+    "metrics": "DGP;vertical eye illuminance;glare class;paired change;action count",
+    "baseline_protocol": "Match views and solar conditions across fixed apertures, rule mappings and learned control. Add delays, bounds and operation cost to annual sequences; report DGP distributions, residual exposure and actions.",
+    "budget": "Study-specific design/simulation counts retained in quantities; proposed comparisons match simulator calls and sensing budgets",
+    "version_date": "2026-12-05; 2026-12-05",
+    "official_url": "https://solarlits.com/article/jd-2026-00061",
+    "license_and_access": "Article CC BY 4.0; software and dataset permissions are separate",
+    "paper_url": "https://solarlits.com/article/jd-2026-00061",
+    "reported_results": {
+      "mean_relative_DGP_reduction_percent": 12.2
+    },
+    "protocol_notes": "Three view scenarios, two solstices and three times define eighteen paired conditions. DGP decreases in seventeen, with mean relative reduction 12.2%; seven shaded conditions retain disturbing/intolerable classes."
+  },
+  {
+    "id": "classroom-shading-morning-design-loop-2026-protocol",
+    "paper_id": "classroom-shading-morning-design-loop-2026",
+    "resource_type": "study protocol",
+    "task": "Shading combinations for morning classroom use",
+    "input": "Four shading families, lengths, angles and morning schedule",
+    "output": "Shading combinations for morning classroom use",
+    "scale": "4 shading_families; 1 case_classrooms",
+    "unit": "shading_families; case_classrooms",
+    "quantities": [
+      {
+        "unit": "shading_families",
+        "value": 4
+      },
+      {
+        "unit": "case_classrooms",
+        "value": 1
+      }
+    ],
+    "origin": "Original computational scenarios and study-specific field references",
+    "annotation": "The case has WWR98% and WFR52.33%, with 2022–2023 weather and an 08:00–09:15 morning focus. Morning and full-occupancy evaluation are separate; UGR and view-dependent DGP retain their definitions.",
+    "train_validation_test_split": "Study-specific scenarios; proposed comparisons retain complete geometry, weather and view identities",
+    "generalization_split": "Proposed complete-geometry, weather, view or luminaire holdouts, according to the comparison design",
+    "leakage_control": "Proposed calibration and parameter selection within the fitting scenes; retained test identities stay separate",
+    "metrics": "Study-schedule sDA;ASE;UDI;UGR;lighting energy;view-specific DGP in proposed comparisons",
+    "baseline_protocol": "Match shading area/material across sequential composition, exhaustive combinations and surrogate screening. Recalculate morning and complete occupied schedules, with view-, season- and position-specific errors and outcomes.",
+    "budget": "Study-specific design/simulation counts retained in quantities; proposed comparisons match simulator calls and sensing budgets",
+    "version_date": "2026-10-10; 2026-10-10",
+    "official_url": "https://solarlits.com/article/jd-2026-00192",
+    "license_and_access": "Article CC BY 4.0; software and dataset permissions are separate",
+    "paper_url": "https://solarlits.com/article/jd-2026-00192",
+    "reported_results": {
+      "case_WWR_percent": 98,
+      "case_WFR_percent": 52.33,
+      "morning_start": "08:00",
+      "morning_end": "09:15"
+    },
+    "protocol_notes": "The case has WWR98% and WFR52.33%, with 2022–2023 weather and an 08:00–09:15 morning focus. Morning and full-occupancy evaluation are separate; UGR and view-dependent DGP retain their definitions."
+  },
+  {
+    "id": "sports-hall-multispectral-calibration-2026-protocol",
+    "paper_id": "sports-hall-multispectral-calibration-2026",
+    "resource_type": "study protocol",
+    "task": "Multispectral calibration interface for large electric-lit spaces",
+    "input": "Lamp spectra, field points across five courts and Lark channels",
+    "output": "Multispectral calibration interface for large electric-lit spaces",
+    "scale": "5 badminton_courts",
+    "unit": "badminton_courts",
+    "quantities": [
+      {
+        "unit": "badminton_courts",
+        "value": 5
+      }
+    ],
+    "origin": "Original computational scenarios and study-specific field references",
+    "annotation": "The electric-lit hall supplies measurements across five courts. Calibrated vertical-illuminance error spans −0.4% to +1.5%; spectra, CS and m-EDI retain separate errors.",
+    "train_validation_test_split": "Study-specific scenarios; proposed comparisons retain complete geometry, weather and view identities",
+    "generalization_split": "Proposed complete-geometry, weather, view or luminaire holdouts, according to the comparison design",
+    "leakage_control": "Proposed calibration and parameter selection within the fitting scenes; retained test identities stay separate",
+    "metrics": "Vertical illuminance error;spectral irradiance error;CS;melanopic EDI",
+    "baseline_protocol": "Hold out luminaires, points and spectra across global scaling and channel-wise calibration. Test transfer under mixed daylight, reporting illuminance, spectral and eye-level m-EDI errors separately.",
+    "budget": "Study-specific design/simulation counts retained in quantities; proposed comparisons match simulator calls and sensing budgets",
+    "version_date": "2026-07-19; 2026-07-19",
+    "official_url": "https://solarlits.com/article/jd-2026-00181",
+    "license_and_access": "Article CC BY 4.0; software and dataset permissions are separate",
+    "paper_url": "https://solarlits.com/article/jd-2026-00181",
+    "reported_results": {
+      "calibrated_vertical_illuminance_error_percent_range": [
+        -0.4,
+        1.5
+      ]
+    },
+    "protocol_notes": "The electric-lit hall supplies measurements across five courts. Calibrated vertical-illuminance error spans −0.4% to +1.5%; spectra, CS and m-EDI retain separate errors."
+  },
+  {
+    "id": "differentiable-ugr-contrast-optimization-2026-protocol",
+    "paper_id": "differentiable-ugr-contrast-optimization-2026",
+    "resource_type": "study protocol",
+    "task": "Continuous glare objectives for material and emitter design",
+    "input": "Known indoor geometry,materials,emitters and observer",
+    "output": "Optimized materials/emitters and continuous UGR objective",
+    "scale": "3 radiometric_domains; 64 spatial_map_width; 4096 spatial_map_parameters",
+    "unit": "radiometric_domains; spatial_map_width; spatial_map_parameters",
+    "quantities": [
+      {
+        "unit": "radiometric_domains",
+        "value": 3
+      },
+      {
+        "unit": "spatial_map_width",
+        "value": 64
+      },
+      {
+        "unit": "spatial_map_parameters",
+        "value": 4096
+      }
+    ],
+    "origin": "Physical path tracing and reference interior scenes",
+    "annotation": "Luminance,source masks,background and color separate",
+    "train_validation_test_split": "Scene/view/material holdouts proposed;scalar and spatial-map experiments separate",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Soft/hard UGR;luminance;task illuminance;color shift;convergence time",
+    "baseline_protocol": "Match views,flux and feasible ranges while crossing hard/soft masks,PSF and smoothness. Compare against CMA-ES/Powell under shared time/sample budgets,reporting UGR,task-plane illuminance,background luminance and color.",
+    "budget": "Matchedsamples/time;64×64map vs1scalarIOR distinct",
+    "version_date": "2026-07-06; 2026",
+    "official_url": "https://github.com/LinasBeres/differentiable-unified-glare-rating",
+    "license_and_access": "Author code MIT;adapted scenes retain original credits.",
+    "paper_url": "https://arxiv.org/abs/2607.04796",
+    "reported_results": {},
+    "protocol_notes": "Experiments separate surface, boundary and source domains. Scalar IOR and 64×64 spatial maps are evaluated separately; the latter have 4096 parameters. Background preservation and neutral masks accompany glare, light-output and color evaluation."
+  },
+  {
+    "id": "metric-specific-light-transport-saliency-2026-protocol",
+    "paper_id": "metric-specific-light-transport-saliency-2026",
+    "resource_type": "study protocol",
+    "task": "Physical parameter sensitivity of glare and luminance objectives",
+    "input": "Differentiable scene,metric and uniform material parameters",
+    "output": "Signed parameter derivatives and material saliency",
+    "scale": "6 max_path_bounces; 1024 samples_per_pixel",
+    "unit": "max_path_bounces; samples_per_pixel",
+    "quantities": [
+      {
+        "unit": "max_path_bounces",
+        "value": 6
+      },
+      {
+        "unit": "samples_per_pixel",
+        "value": 1024
+      }
+    ],
+    "origin": "Interior path tracing and independent parameter perturbations",
+    "annotation": "Separate UGR,mean-luminance and ResNet50-logit rankings",
+    "train_validation_test_split": "Local perturbation validation;cross-view/sky holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Derivative magnitude/sign;rank agreement;realized metric change;render budget",
+    "baseline_protocol": "Normalize perturbations by feasible ranges or manufacturing tolerances. Compare reverse gradients,finite differences and Morris screening under shared transport budgets;rerank across views/skies and score top-k recall and realized metric changes.",
+    "budget": "PRB;1024spp;validationstep learningrate0.01",
+    "version_date": "2026-07-23; 2026",
+    "official_url": "https://arxiv.org/abs/2607.21562",
+    "license_and_access": "Official arXiv author version;BMVC proceedings identity and institutional publication list.",
+    "paper_url": "https://arxiv.org/abs/2607.21562",
+    "reported_results": {},
+    "protocol_notes": "Mitsuba 3, PRB and DrJit use up to six bounces and 1024 spp. Independent small parameter steps validate local rankings; the study focuses on uniform object-level material parameters."
+  },
+  {
+    "id": "icarus-exposure-bracket-sky-2026-protocol",
+    "paper_id": "icarus-exposure-bracket-sky-2026",
+    "resource_type": "study protocol",
+    "task": "Multi-exposure sky modeling and illumination boundaries",
+    "input": "Sun/cloud semantics,style and exposure conditions",
+    "output": "FDR sky maps and downstream illumination",
+    "scale": "256 comparison_resolution_low; 512 comparison_resolution_high; 0.5 solar_disk_degrees",
+    "unit": "comparison_resolution_low; comparison_resolution_high; solar_disk_degrees",
+    "quantities": [
+      {
+        "unit": "comparison_resolution_low",
+        "value": 256
+      },
+      {
+        "unit": "comparison_resolution_high",
+        "value": 512
+      },
+      {
+        "unit": "solar_disk_degrees",
+        "value": 0.5
+      }
+    ],
+    "origin": "LavalHDR skies and image-based lighting simulations",
+    "annotation": "Visual quality and uncompressed HDR quantities separate",
+    "train_validation_test_split": "Single-locality dataset;cross-site/day holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "EV;integrated illumination;solid-angle peak quantity;FID;HDR-VDP3;room illuminance",
+    "baseline_protocol": "Match sun direction,cloud masks and exposure calibration across single-map and bracket models. Render one room under each environment and evaluate solar energy,directionality,illuminance and glare across resolutions/fusion methods.",
+    "budget": "Matchsolar/cloudconditions,resolution,fusionandtransportcalls",
+    "version_date": "2026-03-05",
+    "official_url": "https://arxiv.org/abs/2603.05758",
+    "license_and_access": "Official author project;dataset terms follow original provider.",
+    "paper_url": "https://arxiv.org/abs/2603.05758",
+    "reported_results": {},
+    "protocol_notes": "LavalHDR sky data support 256²/512² comparisons;512² resolves an approximately 0.5°solar disk. Visual metrics use gamma-compressed images, while exposure range and solid-angle-weighted quantities use uncompressed HDR."
+  },
+  {
+    "id": "joint-sky-csi-diffusion-2026-protocol",
+    "paper_id": "joint-sky-csi-diffusion-2026",
+    "resource_type": "study protocol",
+    "task": "Joint probabilistic forecasting of sky video and clear-sky index",
+    "input": "Eight sky frames and deterministic time/solar covariates",
+    "output": "Eight future frames and clear-sky-index/irradiance distributions",
+    "scale": "2 cadence_minutes; 8 history_frames; 8 future_frames; 16 forecast_horizon_minutes; 1998 matched_test_windows",
+    "unit": "cadence_minutes; history_frames; future_frames; forecast_horizon_minutes; matched_test_windows",
+    "quantities": [
+      {
+        "unit": "cadence_minutes",
+        "value": 2
+      },
+      {
+        "unit": "history_frames",
+        "value": 8
+      },
+      {
+        "unit": "future_frames",
+        "value": 8
+      },
+      {
+        "unit": "forecast_horizon_minutes",
+        "value": 16
+      },
+      {
+        "unit": "matched_test_windows",
+        "value": 1998
+      }
+    ],
+    "origin": "SIRTA imagery/GHI with version-specific timestamps",
+    "annotation": "Matched,contiguous and quality-reviewed subsets separate",
+    "train_validation_test_split": "2023 80/10/10;2021–2022train/validation→2023test",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "GHI RMSE W/m²;CRPS;CRPSS;interval coverage;ramp-event scores",
+    "baseline_protocol": "Match camera,history and horizon across joint heads and separate regression on identical generated frames. Score whole-day/cross-year/cloud-condition RMSE,CRPS and coverage,then supply identical forecast ensembles to shading policies and measure illuminance/glare violations and actuation cost.",
+    "budget": "Sameinputcontract;withmeasuredGHI baselines separate;50reverse steps",
+    "version_date": "2026-10-15",
+    "official_url": "https://arxiv.org/abs/2610.21795",
+    "license_and_access": "SIRTA access through original provider;paper dataset/version protocol.",
+    "paper_url": "https://arxiv.org/abs/2610.21795",
+    "reported_results": {},
+    "protocol_notes": "SIRTA uses two-minute 64×64 imagery:eight past frames predict eight future frames over 16 minutes. A2023 80/10/10 split and 2021–2022→2023 evaluation are separate. The 1998-window matched subset has separate continuity and later-QC subsets."
+  },
+  {
+    "id": "air-semantic-facts-photometric-fit-2026-protocol",
+    "paper_id": "air-semantic-facts-photometric-fit-2026",
+    "resource_type": "study protocol",
+    "task": "Alternating semantic material facts and photometric light fitting",
+    "input": "Room mesh,known cameras and common-exposure photographs",
+    "output": "Lights,per-surface materials and relightable Blender scenes",
+    "scale": "4 synthetic_rooms; 132 training_images_per_room; 18 heldout_views_per_room; 3 new_lighting_setups",
+    "unit": "synthetic_rooms; training_images_per_room; heldout_views_per_room; new_lighting_setups",
+    "quantities": [
+      {
+        "unit": "synthetic_rooms",
+        "value": 4
+      },
+      {
+        "unit": "training_images_per_room",
+        "value": 132
+      },
+      {
+        "unit": "heldout_views_per_room",
+        "value": 18
+      },
+      {
+        "unit": "new_lighting_setups",
+        "value": 3
+      }
+    ],
+    "origin": "Synthetic rebuilt Bitterli rooms and an Unreal-derived apartment",
+    "annotation": "Physical ground truth and images;semantic facts supplied by the agent",
+    "train_validation_test_split": "Held-out18views×3newlighting setups;one result run per room",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "PSNR dB;relative brightness;parameter uncertainty;fact consistency;agent cost",
+    "baseline_protocol": "Match geometry,cameras,exposure and agent budgets while crossing semantic facts,measurement tools and review loops. Retain fact revisions,parameter intervals and brightness-scale errors;test decomposition under new lights,views and real rooms.",
+    "budget": "Uniformgeometry/cameras;baselineHDR/RGBinputs distinct;512sppundenoised relighting",
+    "version_date": "2026-12-05",
+    "official_url": "https://github.com/Ryu0523/AIR",
+    "license_and_access": "Author code MIT;source scenes retain their own credits/access.",
+    "paper_url": "https://arxiv.org/abs/2612.08726",
+    "reported_results": {},
+    "protocol_notes": "Four synthetic rooms each have 132 training images,18 held-out views and three new lighting setups. Table 2 separates original/new-light median PSNR, with tool-free agents, IRIS and FIPT under their stated HDR/RGB input contracts."
+  },
+  {
+    "id": "roomlight-depth-hdr-prior-2026-protocol",
+    "paper_id": "roomlight-depth-hdr-prior-2026",
+    "resource_type": "study protocol",
+    "task": "Finite-distance indoor illumination prior",
+    "input": "HDR panoramas, estimated depth and reference-object images",
+    "output": "Depth-aligned radiance and optimizable area emitters",
+    "scale": "2233 training_panoramas; 25 external_prior_evaluation_panoramas",
+    "unit": "training_panoramas; external_prior_evaluation_panoramas",
+    "quantities": [
+      {
+        "unit": "training_panoramas",
+        "value": 2233
+      },
+      {
+        "unit": "external_prior_evaluation_panoramas",
+        "value": 25
+      }
+    ],
+    "origin": "Named illumination, sky or scene resources in the original study",
+    "annotation": "Laval panoramas receive nadir completion and pseudo-depth, yielding2233 training samples. Twenty-five external panoramas evaluate the prior, with separate LDR, linear-HDR and depth metrics.",
+    "train_validation_test_split": "Study-specific reported splits; proposed scene, capture-session and complete-weather-day holdouts follow comparison design",
+    "generalization_split": "Reported paper-specific split; proposed building/panorama/session or complete-day grouping for transfer comparisons",
+    "leakage_control": "Keep panorama crops, adjacent frames, co-located cameras and related scene variants within their source group; fit normalization using training records",
+    "metrics": "LDR PSNR/SSIM/LPIPS;linear-HDR PSNR;depth AbsRel;render error",
+    "baseline_protocol": "Fix radiometric calibration and materials while varying panorama position, object separation and emitter distance. Compare far-field maps and2.5D emitters through spatial illuminance, shadows and cross-position fitting.",
+    "budget": "Proposed comparisons match observations, rendering calls, fitting steps and inference budgets",
+    "version_date": "2026-09-23",
+    "official_url": "https://github.com/andreead-a/RoomLight",
+    "license_and_access": "Paper, software and original dataset permissions retain separate identities",
+    "paper_url": "https://arxiv.org/abs/2609.28300",
+    "reported_results": {},
+    "protocol_notes": "Laval panoramas receive nadir completion and pseudo-depth, yielding 2233 training samples. Twenty-five external panoramas evaluate the prior, with separate LDR, linear-HDR and depth metrics."
+  },
+  {
+    "id": "aegir-local-area-emitter-2026-protocol",
+    "paper_id": "aegir-local-area-emitter-2026",
+    "resource_type": "study protocol",
+    "task": "Local area emitters and material decomposition",
+    "input": "Multi-view images, initial geometry and emitter candidates",
+    "output": "Decomposed area emitters, materials and illumination",
+    "scale": "20000 deferred_optimization_steps; 40 reported_single_GPU_minutes_approx",
+    "unit": "deferred_optimization_steps; reported_single_GPU_minutes_approx",
+    "quantities": [
+      {
+        "unit": "deferred_optimization_steps",
+        "value": 20000
+      },
+      {
+        "unit": "reported_single_GPU_minutes_approx",
+        "value": 40
+      }
+    ],
+    "origin": "Named illumination, sky or scene resources in the original study",
+    "annotation": "First posted June26 and revised June30. Deferred shading uses20000 steps, about40 minutes on one RTX4090. Pure-lighting tests fix reference geometry/materials, separate local/environment lighting and score raw renders.",
+    "train_validation_test_split": "Study-specific reported splits; proposed scene, capture-session and complete-weather-day holdouts follow comparison design",
+    "generalization_split": "Reported paper-specific split; proposed building/panorama/session or complete-day grouping for transfer comparisons",
+    "leakage_control": "Keep panorama crops, adjacent frames, co-located cameras and related scene variants within their source group; fit normalization using training records",
+    "metrics": "PSNR;SSIM;LPIPS;local/environment light reconstruction;render cost",
+    "baseline_protocol": "Cross emitter extent, angular profile and count on fixed geometry/materials. Match path samples and optimization steps; report attenuation, soft shadows, rendering error and fixture-parameter deviations.",
+    "budget": "Proposed comparisons match observations, rendering calls, fitting steps and inference budgets",
+    "version_date": "2026-06-26",
+    "official_url": "https://arxiv.org/abs/2606.28635",
+    "license_and_access": "Paper, software and original dataset permissions retain separate identities",
+    "paper_url": "https://arxiv.org/abs/2606.28635",
+    "reported_results": {},
+    "protocol_notes": "First posted June 26 and revised June 30. Deferred shading uses 20000 steps, about 40 minutes on one RTX4090. Pure-lighting tests fix reference geometry/materials, separate local/environment lighting and score raw renders."
+  },
+  {
+    "id": "artisan3d-light-material-diagnosis-2026-protocol",
+    "paper_id": "artisan3d-light-material-diagnosis-2026",
+    "resource_type": "study protocol",
+    "task": "Adaptive diagnosis of geometry/material/lighting ambiguity",
+    "input": "Sparse images, cameras and measurement tools",
+    "output": "Editable geometry, materials and lights",
+    "scale": "5 synthetic_scenes; 5 real_phone_scenes; 5 stage_agent_types; 4 ambiguity_groups",
+    "unit": "synthetic_scenes; real_phone_scenes; stage_agent_types; ambiguity_groups",
+    "quantities": [
+      {
+        "unit": "synthetic_scenes",
+        "value": 5
+      },
+      {
+        "unit": "real_phone_scenes",
+        "value": 5
+      },
+      {
+        "unit": "stage_agent_types",
+        "value": 5
+      },
+      {
+        "unit": "ambiguity_groups",
+        "value": 4
+      }
+    ],
+    "origin": "Named illumination, sky or scene resources in the original study",
+    "annotation": "Five synthetic and five real scenes evaluate reconstruction, ambiguity and edit response. Patches, edges, bright spots and materials form four ambiguity groups; changed lighting/edits probe decomposition.",
+    "train_validation_test_split": "Study-specific reported splits; proposed scene, capture-session and complete-weather-day holdouts follow comparison design",
+    "generalization_split": "Reported paper-specific split; proposed building/panorama/session or complete-day grouping for transfer comparisons",
+    "leakage_control": "Keep panorama crops, adjacent frames, co-located cameras and related scene variants within their source group; fit normalization using training records",
+    "metrics": "Perceptual reconstruction;ambiguity diagnosis;edit correctness;time/tokens",
+    "baseline_protocol": "Fix input views and total budget while crossing planning, fitting tools, skills and verification. Edit illumination and albedo for the same bright patch and measure multi-view consistency and physical responses.",
+    "budget": "Proposed comparisons match observations, rendering calls, fitting steps and inference budgets",
+    "version_date": "2026-12-09",
+    "official_url": "https://arxiv.org/abs/2612.14445",
+    "license_and_access": "Paper, software and original dataset permissions retain separate identities",
+    "paper_url": "https://arxiv.org/abs/2612.14445",
+    "reported_results": {},
+    "protocol_notes": "Five synthetic and five real scenes evaluate reconstruction, ambiguity and edit response. Patches, edges, bright spots and materials form four ambiguity groups; changed lighting/edits probe decomposition."
+  },
+  {
+    "id": "farsky-task-aware-latent-2026-protocol",
+    "paper_id": "farsky-task-aware-latent-2026",
+    "resource_type": "study protocol",
+    "task": "Task-aware latent probabilistic sky forecasts",
+    "input": "Historical all-sky images and synchronized irradiance",
+    "output": "Future irradiance distributions and sky samples",
+    "scale": "30 image_interval_seconds; 128 input_image_side_pixels; 60 PVOT_test_days; 12 PVOT_validation_days; 28 METAS_test_days",
+    "unit": "image_interval_seconds; input_image_side_pixels; PVOT_test_days; PVOT_validation_days; METAS_test_days",
+    "quantities": [
+      {
+        "unit": "image_interval_seconds",
+        "value": 30
+      },
+      {
+        "unit": "input_image_side_pixels",
+        "value": 128
+      },
+      {
+        "unit": "PVOT_test_days",
+        "value": 60
+      },
+      {
+        "unit": "PVOT_validation_days",
+        "value": 12
+      },
+      {
+        "unit": "METAS_test_days",
+        "value": 28
+      }
+    ],
+    "origin": "Named illumination, sky or scene resources in the original study",
+    "annotation": "Images arrive every30s;1Hz irradiance becomes minute averages. Inputs are128², with solar elevation>10° and near-clear days filtered. PVOT has60 test/12 validation days; METAS has28 test days. Co-located cameras share day splits.",
+    "train_validation_test_split": "Study-specific reported splits; proposed scene, capture-session and complete-weather-day holdouts follow comparison design",
+    "generalization_split": "Reported paper-specific split; proposed building/panorama/session or complete-day grouping for transfer comparisons",
+    "leakage_control": "Keep panorama crops, adjacent frames, co-located cameras and related scene variants within their source group; fit normalization using training records",
+    "metrics": "RMSE;forecast skill;CRPS;prediction intervals;ramp F1",
+    "baseline_protocol": "Group complete weather days and add a deployment distribution including clear days. Match ensemble size/horizons across direct-latent and image-then-regression forecasts; report CRPS, ramp F1 and shading-action cost.",
+    "budget": "Proposed comparisons match observations, rendering calls, fitting steps and inference budgets",
+    "version_date": "2026-08-06",
+    "official_url": "https://arxiv.org/abs/2608.11254",
+    "license_and_access": "Paper, software and original dataset permissions retain separate identities",
+    "paper_url": "https://arxiv.org/abs/2608.11254",
+    "reported_results": {},
+    "protocol_notes": "Images arrive every 30 s;1Hz irradiance becomes minute averages. Inputs are 128², with solar elevation>10° and near-clear days filtered. PVOT has 60 test/12 validation days; METAS has 28 test days. Co-located cameras share day splits."
+  },
+  {
+    "id": "solcloudllm-sky-series-fusion-2026-protocol",
+    "paper_id": "solcloudllm-sky-series-fusion-2026",
+    "resource_type": "study protocol",
+    "task": "Bidirectional fusion of sky and numerical patches",
+    "input": "64² sky images and historical GHI or PV",
+    "output": "Dataset-specific multi-step GHI or PV",
+    "scale": "2 SIRTA_step_minutes; 1 SKIPPD_step_minutes; [16, 32, 64] forecast_steps; 20 SKIPPD_test_days; 100 SKIPPD_validation_days",
+    "unit": "SIRTA_step_minutes; SKIPPD_step_minutes; forecast_steps; SKIPPD_test_days; SKIPPD_validation_days",
+    "quantities": [
+      {
+        "unit": "SIRTA_step_minutes",
+        "value": 2
+      },
+      {
+        "unit": "SKIPPD_step_minutes",
+        "value": 1
+      },
+      {
+        "unit": "forecast_steps",
+        "value": [
+          16,
+          32,
+          64
+        ]
+      },
+      {
+        "unit": "SKIPPD_test_days",
+        "value": 20
+      },
+      {
+        "unit": "SKIPPD_validation_days",
+        "value": 100
+      }
+    ],
+    "origin": "Named illumination, sky or scene resources in the original study",
+    "annotation": "SIRTA2-min steps yield32/64/128-min horizons from16/32/64 steps, with2017–18 training and2019 half-year validation/test. SKIPP’D1-min steps predict PV using20 test and100 validation days.",
+    "train_validation_test_split": "Study-specific reported splits; proposed scene, capture-session and complete-weather-day holdouts follow comparison design",
+    "generalization_split": "Reported paper-specific split; proposed building/panorama/session or complete-day grouping for transfer comparisons",
+    "leakage_control": "Keep panorama crops, adjacent frames, co-located cameras and related scene variants within their source group; fit normalization using training records",
+    "metrics": "Normalized MSE/MAE;clear/cloudy stratification;few-shot error;inference cost",
+    "baseline_protocol": "Fix day splits, windows and backbone budgets across one-way, bidirectional and numerical-only fusion. Report normalized errors by sky state and test the contribution of images to shading lead time.",
+    "budget": "Proposed comparisons match observations, rendering calls, fitting steps and inference budgets",
+    "version_date": "2026-09-10",
+    "official_url": "https://arxiv.org/abs/2609.11135",
+    "license_and_access": "Paper, software and original dataset permissions retain separate identities",
+    "paper_url": "https://arxiv.org/abs/2609.11135",
+    "reported_results": {},
+    "protocol_notes": "SIRTA2-min steps yield 32/64/128-min horizons from 16/32/64 steps, with 2017–18 training and 2019 half-year validation/test. SKIPP’D1-min steps predict PV using 20 test and 100 validation days."
+  },
+  {
+    "id": "holilight-semantic-editable-illumination-2026-protocol",
+    "paper_id": "holilight-semantic-editable-illumination-2026",
+    "resource_type": "study protocol",
+    "task": "Semantic light sources, panoramas and editing",
+    "input": "Photos/panoramas and target light-source conditions",
+    "output": "Semantic sources, HDR maps and edited outputs",
+    "scale": "5938 real_HDR_panoramas; 9 azimuth_crops_per_panorama; 7 max_OLAT_renders_per_view; 9 diffuse_spheres_in_render_loss",
+    "unit": "real_HDR_panoramas; azimuth_crops_per_panorama; max_OLAT_renders_per_view; diffuse_spheres_in_render_loss",
+    "quantities": [
+      {
+        "unit": "real_HDR_panoramas",
+        "value": 5938
+      },
+      {
+        "unit": "azimuth_crops_per_panorama",
+        "value": 9
+      },
+      {
+        "unit": "max_OLAT_renders_per_view",
+        "value": 7
+      },
+      {
+        "unit": "diffuse_spheres_in_render_loss",
+        "value": 9
+      }
+    ],
+    "origin": "Named illumination, sky or scene resources in the original study",
+    "annotation": "5938 real HDR panoramas supply nine azimuthal crops each; LuxRemix offers up to seven OLAT renders. Light-source scores use pseudo-reference ASGs for recall, direction, intensity, color and shape.",
+    "train_validation_test_split": "Study-specific reported splits; proposed scene, capture-session and complete-weather-day holdouts follow comparison design",
+    "generalization_split": "Reported paper-specific split; proposed building/panorama/session or complete-day grouping for transfer comparisons",
+    "leakage_control": "Keep panorama crops, adjacent frames, co-located cameras and related scene variants within their source group; fit normalization using training records",
+    "metrics": "Recall@30;direction error;log-intensity error;color angle;shape IoU;render RMSE",
+    "baseline_protocol": "Split by original panorama/scene; fix cameras/materials while editing visible and off-screen lights. Compare ASG parameters, environment maps and indoor calculations, retaining source identity and energy changes.",
+    "budget": "Proposed comparisons match observations, rendering calls, fitting steps and inference budgets",
+    "version_date": "2026-12-01",
+    "official_url": "https://arxiv.org/abs/2612.02776",
+    "license_and_access": "Paper, software and original dataset permissions retain separate identities",
+    "paper_url": "https://arxiv.org/abs/2612.02776",
+    "reported_results": {},
+    "protocol_notes": "5938 real HDR panoramas supply nine azimuthal crops each; LuxRemix offers up to seven OLAT renders. Light-source scores use pseudo-reference ASGs for recall, direction, intensity, color and shape."
+  },
+  {
+    "id": "unihdr-measurement-anchored-radiance-2026-protocol",
+    "paper_id": "unihdr-measurement-anchored-radiance-2026",
+    "resource_type": "study protocol",
+    "task": "Measurement-anchored HDR recovery",
+    "input": "One8-bit image, noise and clipping mask",
+    "output": "Linear HDR and inverse camera response",
+    "scale": "86580 training_LDR_HDR_pairs; 4170 source_panoramas; 181 SI_HDR_test_scenes; 150 Laval_test_panoramas; 117 outdoor_test_panoramas; 12 transformer_evaluations_per_image",
+    "unit": "training_LDR_HDR_pairs; source_panoramas; SI_HDR_test_scenes; Laval_test_panoramas; outdoor_test_panoramas; transformer_evaluations_per_image",
+    "quantities": [
+      {
+        "unit": "training_LDR_HDR_pairs",
+        "value": 86580
+      },
+      {
+        "unit": "source_panoramas",
+        "value": 4170
+      },
+      {
+        "unit": "SI_HDR_test_scenes",
+        "value": 181
+      },
+      {
+        "unit": "Laval_test_panoramas",
+        "value": 150
+      },
+      {
+        "unit": "outdoor_test_panoramas",
+        "value": 117
+      },
+      {
+        "unit": "transformer_evaluations_per_image",
+        "value": 12
+      }
+    ],
+    "origin": "Named illumination, sky or scene resources in the original study",
+    "annotation": "86580 training pairs include4170 source panoramas. Evaluation covers181 SI-HDR scenes,150 Laval interiors and117 outdoor panoramas. Each image uses12 transformer evaluations; HDR alignment uses the unclipped-region median luminance ratio.",
+    "train_validation_test_split": "Study-specific reported splits; proposed scene, capture-session and complete-weather-day holdouts follow comparison design",
+    "generalization_split": "Reported paper-specific split; proposed building/panorama/session or complete-day grouping for transfer comparisons",
+    "leakage_control": "Keep panorama crops, adjacent frames, co-located cameras and related scene variants within their source group; fit normalization using training records",
+    "metrics": "PU21-PSNR/SSIM;highlight energy/quantile/spatial error;render RMSE;sun direction",
+    "baseline_protocol": "Hold out source panoramas/capture sessions and cross response estimation, anchoring and noise release. Score highlight energy, quantiles, position and rendered lighting, then add absolute photometric references for indoor illuminance.",
+    "budget": "Proposed comparisons match observations, rendering calls, fitting steps and inference budgets",
+    "version_date": "2026-11-29",
+    "official_url": "https://github.com/xpchu/UniHDR",
+    "license_and_access": "Paper, software and original dataset permissions retain separate identities",
+    "paper_url": "https://arxiv.org/abs/2611.40149",
+    "reported_results": {},
+    "protocol_notes": "86580 training pairs include 4170 source panoramas. Evaluation covers 181 SI-HDR scenes,150 Laval interiors and 117 outdoor panoramas. Each image uses 12 transformer evaluations; HDR alignment uses the unclipped-region median luminance ratio."
+  },
+  {
+    "id": "library-atrium-ensemble-moo-2026-protocol",
+    "paper_id": "library-atrium-ensemble-moo-2026",
+    "resource_type": "study protocol",
+    "task": "Atrium daylight and cooling optimization",
+    "input": "Atrium, skylight, adjacent-space parameters and climate",
+    "output": "Daylight/cooling predictions and multi-objective designs",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Daylighting; cooling; surrogate error; Pareto/ranking; re-simulation",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-10-01",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117830",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117830",
+    "reported_results": "",
+    "protocol_notes": "Skylight, atrium and adjacent-space parameters jointly define design comparisons. Fixed climate and simulation budgets separate surrogate fitting, NSGA-II search, multi-criteria ranking and final re-simulation, with sensitivity reported by latitude and spatial depth.",
+    "comparison_design": "Skylight, atrium and adjacent-space parameters jointly define design comparisons. Fixed climate and simulation budgets separate surrogate fitting, NSGA-II search, multi-criteria ranking and final re-simulation, with sensitivity reported by latitude and spatial depth."
+  },
+  {
+    "id": "personal-vertical-setpoints-2026-protocol",
+    "paper_id": "personal-vertical-setpoints-2026",
+    "resource_type": "study protocol",
+    "task": "Personal vertical-illuminance setpoints",
+    "input": "Shading events, workstation views and HDR vertical illuminance",
+    "output": "Personal behavioral setpoints and action delays",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Vertical-illuminance setpoint; action delay; person/view context; feedback",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "First online: 2026-07-27 · Publication / issue: 2026-10",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115047",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115047",
+    "reported_results": "",
+    "protocol_notes": "The 90th percentile defines a context-specific behavioral threshold, with workstation, view and time defining samples. Comparisons can distinguish operators from affected colleagues and record action delay, vertical illuminance and explicit preference feedback.",
+    "comparison_design": "The 90th percentile defines a context-specific behavioral threshold, with workstation, view and time defining samples. Comparisons can distinguish operators from affected colleagues and record action delay, vertical illuminance and explicit preference feedback."
+  },
+  {
+    "id": "pv-blinds-vr-discrete-choice-2026-protocol",
+    "paper_id": "pv-blinds-vr-discrete-choice-2026",
+    "resource_type": "study protocol",
+    "task": "PV blind performance and visual preferences",
+    "input": "Blind geometry, daylight/energy labels and VR choices",
+    "output": "Pareto designs, visual preferences and design rankings",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Daylight/energy; Pareto feasibility; choice probabilities; use feedback",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "Publication / issue: 2026-04",
+    "official_url": "https://doi.org/10.1016/j.jobe.2026.115883",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.jobe.2026.115883",
+    "reported_results": "",
+    "protocol_notes": "VR discrete choices interpret and select performance-constrained Pareto designs. Fixed geometry sets, visual presentation and choice budgets support separate daylight, energy, choice-probability and long-term use-feedback metrics.",
+    "comparison_design": "VR discrete choices interpret and select performance-constrained Pareto designs. Fixed geometry sets, visual presentation and choice budgets support separate daylight, energy, choice-probability and long-term use-feedback metrics."
+  }
+]
